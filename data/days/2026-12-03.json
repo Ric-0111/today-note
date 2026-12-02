@@ -1,0 +1,728 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:35:14+09:00",
+  "items": [
+    {
+      "id": "b8d3a083998d",
+      "title": "元西村あさひの外国弁護士ら２人逮捕 インサイダー取引容疑―東京地検特捜部",
+      "summary": "米投資ファンドのカーライル・グループ傘下企業によるＴＯＢ（株式公開買い付け）を巡り、インサイダー取引をしたとして、東京地検特捜部は２日、金融商品取引法違反容疑で、当時西村あさひ法律事務所（東京都千代田区）に外国弁護士として勤務していた会社員安真慧容疑者（３４）＝川崎市＝と、…",
+      "category": "society",
+      "source": "時事通信",
+      "published": "2026-12-02T21:06:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120201004&g=soc&m=rss",
+      "others": [
+        {
+          "source": "朝日新聞",
+          "url": "http://www.asahi.com/articles/ASVD23G6HVD2UTIL01YM.html?ref=rss"
+        },
+        {
+          "source": "毎日新聞",
+          "url": "https://mainichi.jp/articles/20261202/k00/00m/040/231000c"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202ds78_o.jpg"
+    },
+    {
+      "id": "4b08ccf849a9",
+      "title": "スマホのロック解除だけ求めデータ抽出は「違法」 電磁的記録提供命令巡り最高裁が初判断",
+      "summary": "捜査機関が裁判所の令状に基づき、電子データの提出を命じる「電磁的記録提供命令」を巡り、最高裁第1小法廷は、提供側にスマートフォンのロック解除のみを求めた運用は「違法」とする決定を出した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T17:38:42+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+      "others": [
+        {
+          "source": "朝日新聞",
+          "url": "http://www.asahi.com/articles/ASVD20C1CVD2UTIL008M.html?ref=rss"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "f037011b3391",
+      "title": "小惑星ベンヌから生命に重要な物質発見 生物いない環境で初確認",
+      "summary": "小惑星ベンヌの砂や石から、生命を支える物質にみられる「有機リン酸エステル」が見つかった。海洋研究開発機構（JAMSTEC）などの研究チームが発表した。生物がいない環境で、この物質がつくられることを天…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-03T01:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD20QV3VD2UTFL004M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202001722_comm.jpg"
+    },
+    {
+      "id": "742f4976b9ed",
+      "title": "Sakana AIのAIチャットがスマホアプリに 無料で利用可能、有料プランも予定",
+      "summary": "Sakana AIは12月2日、公式のAIチャットアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-03T00:12:20+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/"
+        }
+      ],
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "74e18a0d2f0b",
+      "title": "バフェット氏、長期投資の手法確立 世界から尊敬集める",
+      "summary": "１日死去したウォーレン・バフェット氏は、一代で巨大な複合企業をつくり上げた類いまれな投資家だった。優良企業を見とても長期投資するスタイルを確立。世界中の投資家に影響を与え、尊敬を集めた。",
+      "category": "domestic",
+      "source": "時事通信",
+      "published": "2026-12-03T00:03:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120200669&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202ds84_o.jpg"
+    },
+    {
+      "id": "5bb0dd5748d8",
+      "title": "「日本株事業ナンバーワンへ」 SMBC日興証券・吉岡秀二社長",
+      "summary": "SMBC日興証券は9月末時点で国内企業で初めて、投資信託の選定や運用管理などを一括で担う「ファンドラップ」の運用残高が7兆円を突破した。",
+      "category": "business",
+      "source": "毎日新聞",
+      "published": "2026-12-03T00:00:06+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/020/168000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m020171000p/0c10.jpg?1"
+    },
+    {
+      "id": "dc339e76bbae",
+      "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動 第1弾はトレカの価値を調べるツールなど",
+      "summary": "メルカリは12月2日、AIを使って開発した新サービスをいち早く公開する場「mercari0」（メルカリゼロ）を立ち上げたと発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T23:59:13+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003654/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "e112df4e33cb",
+      "title": "接骨院で高校生にわいせつ・盗撮容疑 柔道整復師を逮捕 一部否認",
+      "summary": "東京都東大和市の接骨院で施術を受けていた女子高校生にわいせつな行為をして、その様子を撮影したとして、警視庁は柔道整復師の男（31）=東京都練馬区=を不同意わいせつと性的姿態撮影等処罰法違反の疑いで逮…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-02T23:22:57+09:00",
+      "url": "http://www.asahi.com/articles/ASVD243QQVD2OXIE031M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202005212_comm.jpg"
+    },
+    {
+      "id": "622a69392046",
+      "title": "肥満症治療薬「フォンデイオ」承認へ 国内初「GLP－1」飲み薬",
+      "summary": "厚生労働省の専門部会は2日、肥満症治療薬「フォンデイオ」の製造販売承認を了承した。正式に承認されれば「GLP―1受容体作動薬」としては国内初の飲み薬となる。日本イーライリリーが申請していた。",
+      "category": "science",
+      "source": "毎日新聞",
+      "published": "2026-12-02T23:09:22+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/040/280000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m040281000p/0c10.jpg?1"
+    },
+    {
+      "id": "9d2c9540691e",
+      "title": "習近平の中国:北東アジアの盟主は誰か 金氏の「中国推し」を強調した習指導部",
+      "summary": "1日の中朝首脳会談に関して両国が明らかにした内容には温度差があったが、中国側発表の特徴は、金氏が習氏の業績や中朝関係の重要性を強調する「中国推し」発言がいくつも並んでいたことだ。",
+      "category": "world",
+      "source": "毎日新聞",
+      "published": "2026-12-02T22:54:34+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/030/242000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m030248000p/0c10.jpg?1"
+    },
+    {
+      "id": "8bbaa8c438cd",
+      "title": "ウクライナ戦域拡大に警鐘 「想像できないほどの危険」―米国務長官",
+      "summary": "ルビオ米国務長官は２日、北大西洋条約機構（ＮＡＴＯ）外相会合に出席するため訪れたブリュッセルで記者団に対し、ウクライナでの戦闘が他国に波及する恐れが強まっていると警鐘を鳴らした。",
+      "category": "world",
+      "source": "時事通信",
+      "published": "2026-12-02T22:52:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120201126&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202ds87_o.jpg"
+    },
+    {
+      "id": "e9feee0b2af9",
+      "title": "関文科相に辞任要求 維新・馬場氏",
+      "summary": "日本維新の会の馬場伸幸前代表は２日夜のＢＳ―ＴＢＳ番組で、政治資金パーティー問題で批判を受けている関芳弘文部科学相の辞任を求めた。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-02T22:39:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120201117&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202ds86_ogp.jpg"
+    },
+    {
+      "id": "b0196c311130",
+      "title": "そあいさん「若い人に夢を」 ノーベル賞授賞式へ出発―羽田空港",
+      "summary": "今年のノーベル化学賞に選ばれた東京理科大のそあい憲三栄誉教授（７６）は２日夜、授賞式が開かれるスウェーデンの首都ストックホルムへの出発を前に、東京・羽田空港で取材に応じた。",
+      "category": "science",
+      "source": "時事通信",
+      "published": "2026-12-02T22:33:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120201110&g=soc&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202at94S_ogp.jpg"
+    },
+    {
+      "id": "432efba661ab",
+      "title": "関文科相のパーティー、26年も官僚が2回参加 問責案否決後に説明",
+      "summary": "関芳弘文部科学相が政治資金パーティーで官僚と企業関係者を引き合わせていた問題で、新たに2026年も2回のパーティーに官僚が参加していたことが分かった。関氏が2日、参院消費減税法案特別委員会で説明し、…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-02T22:23:37+09:00",
+      "url": "http://www.asahi.com/articles/ASVD21VHBVD2UTFK00DM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202002765_comm.jpg"
+    },
+    {
+      "id": "55aec87613dd",
+      "title": "金氏「中国を手本に」 中朝首脳会談2日目、経済依存浮き彫り",
+      "summary": "国賓として中国を訪問している北朝鮮の金正恩（キム・ジョンウン）朝鮮労働党総書記は2日、北京市内で中国の習近平国家主席との小規模会談に臨んだ。",
+      "category": "world",
+      "source": "毎日新聞",
+      "published": "2026-12-02T22:19:59+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/030/264000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m030243000p/0c10.jpg?3"
+    },
+    {
+      "id": "937c1a07de91",
+      "title": "「無用も役立つ」 ノーベル化学賞受賞者の北川進氏、韓国で講演",
+      "summary": "ノーベル化学賞受賞者の北川進・京都大特別教授が2日、韓国のソウル市で講演した。北川氏は「無用だと思えるものも役に立つことがある。枠にとらわれず、自由な発想で考えることが大切だ」と語った。",
+      "category": "science",
+      "source": "毎日新聞",
+      "published": "2026-12-02T22:13:30+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/030/266000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m030267000p/0c10.jpg?1"
+    },
+    {
+      "id": "3325ff883b57",
+      "title": "「もう厳しいのでは」関文科相の「後出し」説明に与野党で高まる批判",
+      "summary": "関芳弘文部科学相は2日の参院消費減税法案特別委員会で、官僚を呼んだ政治資金パーティーの2026年の開催状況を明らかにした。問責決議案が否決されてから、「後出し」の説明を繰り返し、事実関係を明らかにし…",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-02T21:44:20+09:00",
+      "url": "http://www.asahi.com/articles/ASVD242PMVD2UTFK012M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004984_comm.jpg"
+    },
+    {
+      "id": "d620ff02b7d1",
+      "title": "市役所のロッカーから「遺留金」盗んだか 容疑で府中市職員逮捕",
+      "summary": "東京都府中市が市役所内で保管していた遺留金（身寄りのない人が死後残した金）を盗んだとして、警視庁府中署は2日、市生活福祉課職員の岡田駿容疑者（24）を窃盗と建造物侵入容疑で逮捕した。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-02T21:37:24+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/310/213000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/06/09/20260609k0000m040150000p/0c10.jpg?1"
+    },
+    {
+      "id": "d275015c19ac",
+      "title": "高市首相のX発信は「公」？「私」？ 線引きあいまい、責任の所在は",
+      "summary": "高市早苗首相は2日、自身のX（旧ツイッター）で畜産業の支援策などを記す際に使った肉料理の画像について、「了承を得ずに掲載した写真があった」と明らかにした。政府は「個人のアカウント」と強調したが、釈明…",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-02T21:25:01+09:00",
+      "url": "http://www.asahi.com/articles/ASVD241JLVD2UTFK00SM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004771_comm.jpg"
+    },
+    {
+      "id": "9f8b5d4b9ee9",
+      "title": "高市首相、会期内の法案成立を指示 野党は難色、国会攻防激化",
+      "summary": "高市早苗首相は2日、官邸で自民党の萩生田光一幹事長代行と会談し、参院に送付された消費税減税関連法案や衆院選挙制度改革法案を念頭に、12日までの今国会会期内に法案の成立を図るよう指示した。",
+      "category": "politics",
+      "source": "毎日新聞",
+      "published": "2026-12-02T21:19:54+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/010/261000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m010073000p/0c10.jpg?1"
+    },
+    {
+      "id": "db75cf110be5",
+      "title": "スマホ捜査の違法判断、弁護側は評価 憤る検察「現場見えてない」",
+      "summary": "捜査機関が容疑者に電子データの提出を命じる「電磁的記録提供命令」について、最高裁は、容疑者にスマートフォンのロック解除だけをさせ、捜査機関がデータを移す運用は違法だと初めて判断した。大阪の事件で命…",
+      "category": "tech",
+      "source": "朝日新聞",
+      "published": "2026-12-02T21:16:50+09:00",
+      "url": "http://www.asahi.com/articles/ASVD2342SVD2PTIL011M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202003852_comm.jpg"
+    },
+    {
+      "id": "bc8ab81373f3",
+      "title": "官僚の参加は計10回…関文科相、利害関係は明かさず 続投の意向",
+      "summary": "自身の政治資金パーティーに官僚を呼んで説明させていた問題を巡り、関芳弘文部科学相は2日の参院特別委員会で、2026年に開催した会合のうち少なくとも2回に経済産業省と防衛省の職員が参加していたと明らかにした。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-02T21:03:55+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/010/229000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m010234000p/0c10.jpg?1"
+    },
+    {
+      "id": "17a9d2131b4c",
+      "title": "木原官房長官の「勉強会」に官僚出席、野党追及 関氏から飛び火",
+      "summary": "関芳弘文部科学相が官僚を自身の政治資金パーティーに出席させて講師をさせた問題が、木原稔官房長官にも飛び火している。",
+      "category": "politics",
+      "source": "毎日新聞",
+      "published": "2026-12-02T21:00:34+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/010/253000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m010256000p/0c10.jpg?1"
+    },
+    {
+      "id": "58cd3bcf92f5",
+      "title": "つまずいた捜査機関の「新たな武器」 逸脱行為に一定の歯止め",
+      "summary": "最高裁が「違法」とする決定を出した電磁的記録提供命令は、匿名・流動型犯罪グループ（トクリュウ＝匿流）の対策として捜査機関が「新たな武器」と位置付ける手法だった。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-02T20:58:52+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/040/240000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m040246000p/0c10.jpg?1"
+    },
+    {
+      "id": "2172824a6e67",
+      "title": "沖縄の農園で銃弾のような物を発見 現場近くでは過去に米軍の流れ弾",
+      "summary": "1日午後3時35分ごろ、沖縄県名護市の農園の所有者から「解体作業中のビニールハウスから銃弾のようなものを発見した」と沖縄県警に通報があった。現場近くでは過去にアメリカ軍の流れ弾が見つかっており、県警…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-02T20:57:13+09:00",
+      "url": "http://www.asahi.com/articles/ASVD23T50VD2TPOB001M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004620_comm.jpg"
+    },
+    {
+      "id": "eaf7b8107671",
+      "title": "iPS向け培地開発、京大と島津製作所が共同研究 AIで最適化",
+      "summary": "人工多能性幹細胞（iPS細胞）の培養に必要な栄養を供給する「培地」を、特定の機能を持つ細胞への分化に最適となるよう作り出す共同研究を、京都市の島津製作所と京都大iPS細胞研究所（CiRA、サイラ）が始めた。",
+      "category": "science",
+      "source": "毎日新聞",
+      "published": "2026-12-02T20:54:06+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/310/241000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m310250000p/0c10.jpg?1",
+      "glossary": "iPS細胞：体のいろいろな細胞に変わることができる、人工的につくられた細胞。 ／ AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "d50b9ca26f6c",
+      "title": "米ロックアウトで横浜高・織田どうなる？ 専門家「心配ない」",
+      "summary": "米大リーグの「ロックアウト」は米球界挑戦を表明している神奈川・横浜高の織田翔希投手にどんな影響を及ぼすのか。米球界の現場や事情に詳しい専門家に聞いた。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-02T20:37:19+09:00",
+      "url": "https://mainichi.jp/articles/20261202/k00/00m/050/236000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/02/20261202k0000m050237000p/0c10.jpg?1"
+    },
+    {
+      "id": "9c185dd8b7f2",
+      "title": "「配送の仕事通して被害者知った」 高齢女性強盗殺人事件、男が供述",
+      "summary": "広島県庄原市の住宅で2025年6月、一人暮らしの矢吹定代さん（当時84）が殺害された事件で、強盗殺人容疑などで逮捕された男が「配送の仕事を通して矢吹さんを知った」との趣旨の供述をしていることが、捜査…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-02T20:33:29+09:00",
+      "url": "http://www.asahi.com/articles/ASVD23RFRVD2OXIE034M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004572_comm.jpg"
+    },
+    {
+      "id": "29554427cabd",
+      "title": "消防本部から無線機盗み通信傍受か 紛失の1台、別件で逮捕の自宅に",
+      "summary": "宮崎県日向市消防本部は2日、火災や救急搬送などに使う携帯無線機1台が7月に所在不明となり、遺失届の提出先の日向署が別件で逮捕した容疑者の自宅から充電器とともに見つかった、と発表した。同本部によると…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-02T20:30:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD22S9VVD2TNAB003M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004394_comm.jpg"
+    },
+    {
+      "id": "dcdf0fe12ee5",
+      "title": "大リーグのロックアウト、アマチュア選手の渡米や球場職員にも大打撃",
+      "summary": "大リーグは12月2日、ロックアウトに突入した。各球団オーナーを代表する大リーグ機構（MLB）と選手会の労使協定が1日で失効。新協定締結に向けた交渉を重ねてきたが、選手の年俸や年金、医療保険などを含…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-02T20:30:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD23FKWVD2UTQP01FM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004170_comm.jpg"
+    },
+    {
+      "id": "be031745c328",
+      "title": "防衛費巡り小泉氏正念場 「存在見えぬ」自民に不満",
+      "summary": "安全保障関連３文書改定の最大の目玉となる２０２７年度から５年間の防衛費を巡り、自民党内で小泉進次郎防衛相への風当たりが強まっている。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-02T20:30:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120200813&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202at52S_o.jpg"
+    },
+    {
+      "id": "0ccaee1da805",
+      "title": "エヌビディアＣＥＯ、半導体の中国流出認める 米民主党議員が声明",
+      "summary": "米民主党のグレゴリー・ミークス議員は１日、米半導体大手エヌビディアの最高経営責任者（ＣＥＯ）ジェンスン・フアン氏が、同社製半導体の一部が中国に流出していたことを認めたとする声明を発表した。",
+      "category": "tech",
+      "source": "時事通信",
+      "published": "2026-12-02T20:21:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=20261202049654a&g=afp&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/afpnj/photos/AFP049654_00.qui.jpg",
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。"
+    },
+    {
+      "id": "b2ee3be441ec",
+      "title": "ベビーシッター・家事代行、利用費の2割を減税へ 年間最大10万円",
+      "summary": "政府・与党は、ベビーシッターや家事代行サービスの利用費の20%を所得税額から差し引く優遇制度を新設する方向で調整に入った。減税額は年間最大10万円で、2028年1月から5年間の時限措置とする。育児や…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-02T19:44:48+09:00",
+      "url": "http://www.asahi.com/articles/ASVD23FT7VD2ULFA01HM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202004177_comm.jpg"
+    },
+    {
+      "id": "bcb97c69647e",
+      "title": "性被害訴えた男子生徒への対応「不適切」 両親、第三者委設置を要望",
+      "summary": "鹿児島県内の市立中学2年の男子生徒（14）が不登校になっているのは、野球部顧問に股間を触られたと告白した後の学校側の対応が原因だと両親が訴えている問題で、母親が2日、鹿児島市の県庁舎を訪れ、第三者委…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-02T19:40:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD22H86VD2TIPE004M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261202003844_comm.jpg"
+    },
+    {
+      "id": "c4868e7cb82d",
+      "title": "中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査",
+      "summary": "東京都中央区のJR馬喰町駅ホームで11月30日夜、女性が線路に突き落とされて死亡した事件で、殺人未遂容疑で現行犯逮捕された中国籍の日本語学校生・張雨軒容疑者（20）について、警視庁久松署は容疑を殺人に切り替えて捜査を進めている。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-02T18:28:23+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cm4gn99p8kjqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5753/live/b68cab80-ee2c-11f1-a094-5fdc692f3e33.jpg",
+      "importance": 1
+    },
+    {
+      "id": "964d32ac57b3",
+      "title": "渡辺被告に死刑求刑 強盗致死罪で異例―「ルフィ」事件リーダー格・東京地裁",
+      "summary": "フィリピンを拠点とした「ルフィ」と名乗る指示役らによる広域強盗事件で、強盗致死罪などに問われたリーダー格の渡辺優樹被告（４２）の裁判員裁判の公判が２日、東京地裁（石田寿一裁判長）であった。",
+      "category": "society",
+      "source": "時事通信",
+      "published": "2026-12-02T18:27:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120200645&g=soc&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261202at30S_ogp.jpg"
+    },
+    {
+      "id": "7ad26867a1ea",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "summary": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-02T17:30:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "importance": 1
+    },
+    {
+      "id": "f9319c55802f",
+      "title": "通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も",
+      "summary": "秘匿性の高い通信アプリを使ってクレジットカード情報などを公開し売買したとして、京都府警は12月2日、不正アクセス禁止法違反の疑いで高校生の少年（16）＝京都府精華町＝を逮捕した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T17:20:27+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+      "importance": 1
+    },
+    {
+      "id": "96eff0377a96",
+      "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
+      "summary": "HENNGEは出社1日あたりの手当を、導入時の5倍となる5000円まで引き上げた。義務化せず手当で出社を促す理由や出社率の変化、新宿への本社移転の狙いを同社に聞いた。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T17:00:15+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
+      "importance": 1
+    },
+    {
+      "id": "c3bd4bd8254a",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "summary": "",
+      "category": "economy",
+      "source": "日本銀行",
+      "published": "2026-12-02T17:00:00+09:00",
+      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "importance": 1,
+      "checked": true,
+      "glossary": "国債：国が、お金を借りるために出す債券。"
+    },
+    {
+      "id": "73111059bd38",
+      "title": "日本銀行が受入れている担保の残高（11月末）",
+      "summary": "",
+      "category": "economy",
+      "source": "日本銀行",
+      "published": "2026-12-02T17:00:00+09:00",
+      "url": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "46f6f275e69b",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "summary": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-02T17:00:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "961ef15daff3",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "summary": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-02T16:56:09+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "importance": 1
+    },
+    {
+      "id": "22fe1298c7cd",
+      "title": "英チャンネル4、元BBC著名キャスターのインタビューを放映中止 2年前に未成年のわいせつ画像入手で有罪",
+      "summary": "英公共放送チャンネル4は1日、未成年のわいせつ画像を入手したとして有罪となったBBCの元有名キャスター、ヒュー・エドワーズ氏に関するドキュメンタリー番組を、放送予定のわずか2時間前に中止した。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-02T16:49:51+09:00",
+      "url": "https://www.bbc.com/japanese/articles/ckvg2jqjlyw5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79f4/live/850b29e0-edde-11f1-99b6-a35a62fa4264.jpg",
+      "importance": 1
+    },
+    {
+      "id": "7f9e3bf2c74a",
+      "title": "電離放射線障害防止に関する参考資料",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T16:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/0000186714_00001.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "db7a3c5e2f61",
+      "title": "「すすとがれきだらけ」 イスラエル人入植者が放火した疑いの教会内部、BBC記者が報告",
+      "summary": "イスラエルが占領するパレスチナ・ヨルダン川西岸地区で1日、パレスチナの教会2棟が放火され、うち1棟は甚大な被害を受けた。BBCのルーシー・ウィリアムソン中東特派員が報告する。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-02T15:49:16+09:00",
+      "url": "https://www.bbc.com/japanese/watch/cmjeqzkyk3qlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
+      "importance": 1
+    },
+    {
+      "id": "de2a5f7a1472",
+      "title": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T15:21:43+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
+        }
+      ],
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "52c067c05a1d",
+      "title": "ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+      "summary": "VIEW's NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困っている」といった声が出ている。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T15:08:55+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+      "importance": 1
+    },
+    {
+      "id": "1c42029de03c",
+      "title": "ヨルダン川西岸の2教会に放火、イスラエル過激派か 米大使は「忌まわしい行為」と非難",
+      "summary": "イスラエルが占領するパレスチナ・ヨルダン川西岸地区で1日、パレスチナの教会2棟が放火され、うち1棟は甚大な被害を受けた。目撃者らは、イスラエルの過激派が火を放ったとしている。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-02T14:54:41+09:00",
+      "url": "https://www.bbc.com/japanese/articles/c6y0xpqnd27lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
+      "importance": 1
+    },
+    {
+      "id": "9b3322afd951",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "summary": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-02T14:32:51+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/"
+        }
+      ],
+      "importance": 1,
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "b4b1b322a306",
+      "title": "AWSからオープンモデル「Amazon Ergo」登場 ねらうは“中国の牙城”切り崩し？",
+      "summary": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-02T14:02:58+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+      "importance": 1
+    },
+    {
+      "id": "5fdcc724713d",
+      "title": "第14回自殺総合対策の推進に関する有識者会議を開催します",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77779.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "256de44e640d",
+      "title": "第９回医療扶助・健康管理支援等に関する検討会の開催について（報道発表）",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77755.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "158c0d7f22a8",
+      "title": "医薬品規制調和国際会議（ICH）が開催されました ～３ガイドラインが整備されました～",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77747.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "5f95e5e2837a",
+      "title": "「第95回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77741.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "fb0320cd52f7",
+      "title": "第278回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77687.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "cb57e4a4794c",
+      "title": "令和８年度医療機関等の経営状況に係る臨時調査について",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/topics/2026/12/tp1202-1.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "ab1cc43c3cd7",
+      "title": "第40回特定石綿被害建設業務労働者等認定審査会専門委員会 開催案内",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77667.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "520d21ac3477",
+      "title": "社会保障審議会（介護保険部会）",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "9e4469f57e46",
+      "title": "第34回身元特定ＤＮＡ鑑定会議の開催",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-02T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_76853.html",
+      "importance": 1,
+      "checked": true
+    }
+  ]
+}
