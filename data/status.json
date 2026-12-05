@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:30:34+09:00",
+  "generated_at": "2026-12-05T11:45:24+09:00",
   "feeds": [
     {
       "name": "NHK",
@@ -82,7 +82,7 @@
       "name": "厚生労働省",
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "ok": true,
-      "items": 136,
+      "items": 135,
       "error": ""
     },
     {
