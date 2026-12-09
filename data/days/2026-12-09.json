@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T14:18:31+09:00",
+  "items": [
+    {
+      "id": "07a7b40d2947",
+      "title": "広島の歯科医院で発砲か 成人男性とみられる2人死亡",
+      "summary": "9日午前9時15分ごろ、広島市安佐南区伴東の歯科医院で、「拳銃で撃たれた」と110番があった。広島県警によると、2人の死亡が確認された。いずれも成人男性とみられる。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-09T13:07:52+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/040/049000c",
+      "others": [
+        {
+          "source": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026120900508&g=soc&m=rss"
+        },
+        {
+          "source": "朝日新聞",
+          "url": "http://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html?ref=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true
+    },
+    {
+      "id": "c0b4ac41b46d",
+      "title": "森保監督が「自撮りを自撮り」 日本橋三越で報道写真展開幕",
+      "summary": "今年のニュース写真約300点が並ぶ「2026年報道写真展」が9日、東京都中央区の日本橋三越本店で始まった。報道各社が加盟する東京写真記者協会が主催し、今年で67回目。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-09T13:00:51+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/040/054000c",
+      "others": [
+        {
+          "source": "朝日新聞",
+          "url": "http://www.asahi.com/articles/ASVD90R9SVD9UQIP03WM.html?ref=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m040061000p/0c10.jpg?1"
+    },
+    {
+      "id": "bb395461734c",
+      "title": "ロシア拘束の道新記者の不服申し立て棄却 官房長官「遺憾」",
+      "summary": "木原稔官房長官は9日の記者会見で、ロシアの治安機関にスパイ容疑で拘束され勾留中の北海道新聞の今井裕紀記者の不服申し立てが棄却されたことについて「とても遺憾」と述べた。",
+      "category": "world",
+      "source": "毎日新聞",
+      "published": "2026-12-09T11:30:49+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/010/052000c",
+      "others": [
+        {
+          "source": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026120900569&g=pol&m=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2025/11/05/20251105k0000m010448000p/0c10.jpg?2"
+    },
+    {
+      "id": "f28c289541c5",
+      "title": "半導体流出疑惑のメガスピード 複数幹部が中国情報機関と接触か",
+      "summary": "米紙ニューヨーク・タイムズ（NYT）は8日、シンガポールのデータセンター（DC）企業メガスピード・インターナショナルの複数の幹部が中国の情報機関と継続的に接触していたと報じた。",
+      "category": "tech",
+      "source": "毎日新聞",
+      "published": "2026-12-09T11:11:19+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/020/047000c",
+      "others": [
+        {
+          "source": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026120900247&g=int&m=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m030045000p/0c10.jpg?1",
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。"
+    },
+    {
+      "id": "5be394108056",
+      "title": "自民党本部に火炎瓶投げ込んだ被告に懲役15年 法廷で動機語られず",
+      "summary": "東京・永田町の自民党本部に火炎瓶を投げ込んだなどとして、火炎瓶処罰法違反などの罪に問われた臼田敦伸被告（51）の判決が9日、東京地裁であった。江口和伸裁判長は求刑通り懲役15年を言い渡した。被告の…",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-09T14:12:12+09:00",
+      "url": "http://www.asahi.com/articles/ASVD81P4JVD8UTIL012M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261208002301_comm.jpg"
+    },
+    {
+      "id": "16f14cb76f84",
+      "title": "首相官邸襲撃の被告に懲役15年の判決 火炎瓶で警察官を殺害未遂",
+      "summary": "2024年10月の衆院選期間中に自民党本部と首相官邸前の路上で起きた襲撃事件で、警察官に対する殺人未遂や火炎びん処罰法違反などの罪に問われた臼田敦伸被告（51）の裁判員裁判で、東京地裁は9日、求刑通り懲役15年の実刑判決を言い渡した。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-09T14:07:34+09:00",
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/040/222000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/04/15/20260415k0000m040254000p/0c10.jpg?1"
+    },
+    {
+      "id": "1d79886e7742",
+      "title": "リンクサイド:岡田芽依「マリニン選手を間近で見られて…」 JGPファイナル",
+      "summary": "フィギュアスケートのジュニアグランプリシリーズ（JGP）上位6人が争うJGPファイナルの公式練習が9日、中国・重慶の会場であり、昨季のJGPファイナル女子で銅メダルの岡田芽依選手（木下アカデミー）が取材に応じた。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-09T14:03:33+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/050/060000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m050103000p/0c10.jpg?1"
+    },
+    {
+      "id": "ee7d96b31ca2",
+      "title": "第24回匿名介護情報等の提供に関する専門委員会",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-09T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77940.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "273a581e3ec9",
+      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-09T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77896.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "fa61070155b9",
+      "title": "第279回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-09T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77815.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "8969c062ce2a",
+      "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中",
+      "summary": "松井証券は12月4日、楽天証券からの11月の国内株移管額が、1?11月の単月平均の6倍弱に上っていると、ITmedia NEWSの取材に対し明らかにした。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T13:54:14+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003763/10013899/2048"
+    },
+    {
+      "id": "88da37a9f3c6",
+      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
+      "summary": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T13:53:42+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003832/10014067/2048"
+    },
+    {
+      "id": "9e101d49cb65",
+      "title": "韓国与党、最高裁長官の弾劾訴追案を発議 過半数で可決なら初",
+      "summary": "韓国の進歩系与党「共に民主党」などは9日、国会に曺喜大（チョ・ヒデ）大法院長（最高裁判所長官）の弾劾訴追案を発議した。与党が過半数を握る国会で可決されれば、韓国憲政史上初の大法院長の弾劾となる。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-09T13:51:55+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/030/008000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m030056000p/0c10.jpg?1"
+    },
+    {
+      "id": "656c2e2609c7",
+      "title": "米司法省、エヌビディア製チップを中国に密輸したと企業幹部を起訴、メガスピードと連携か",
+      "summary": "米司法省は8日、米半導体大手エヌビディアのコンピューターチップを違法に中国に送っていたとして、中国企業の幹部を起訴した。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-09T13:48:19+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cmn0dpr9ww3xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+      "importance": 1,
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。"
+    },
+    {
+      "id": "007337bd536e",
+      "title": "高級シェア別荘「NOT A HOTEL」上場、株価は一時急落",
+      "summary": "「NOT A HOTEL」のブランドで高級別荘兼ホテルを運営するNOTA（ノタ）が9日、東京証券取引所グロース市場に株式を上場した。初値は1337円と公開価格（1430円）を6.5%下回り、午前の取…",
+      "category": "economy",
+      "source": "朝日新聞",
+      "published": "2026-12-09T13:15:37+09:00",
+      "url": "http://www.asahi.com/articles/ASVD81348VD8ULFA006M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261209001089_comm.jpg"
+    },
+    {
+      "id": "3ff0faab625a",
+      "title": "「全裸男性」事件の49歳被告、殺人罪など一部否認 地裁初公判",
+      "summary": "2025年4月、全裸の男性によるひき逃げや車両盗難の通報が県内で相次いだ事件で、車で追突したバイクの男性を殺害したとして殺人や強盗致傷など10の罪に問われた住所不定、無職、西村大輔被告（49）の裁判員裁判の初公判が9日、さいたま地裁（井下田英樹裁判長）であった。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-09T13:09:16+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/310/079000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2020/12/04/20201204k0000m040075000p/0c10.jpg?1"
+    },
+    {
+      "id": "c32b91df779f",
+      "title": "死亡の1人は歯科医院関係者か 拳銃見つかる 広島の発砲事件",
+      "summary": "9日午前9時15分ごろ、広島市安佐南区伴東の歯科医院で、「拳銃で撃たれた」と110番があった。広島県警によると、現場で2人の死亡が確認された。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-09T13:08:13+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/040/071000c",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "e61187629810",
+      "title": "「ドイツのための選択肢（AfD）」が東部で州政府の実権握る 戦後ドイツで初",
+      "summary": "ドイツ東部のザクセン・アンハルト州議会は8日、「ドイツのための選択肢（AfD）」のウルリヒ・ジーグムント氏（36）を州首相に選出した。第2次世界大戦後のドイツで極右勢力が、地方政府の実権を握るのは初めて。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-09T13:06:49+09:00",
+      "url": "https://www.bbc.com/japanese/watch/cqp9dp7klgpgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4977/live/78415060-f322-11f1-a094-5fdc692f3e33.jpg",
+      "importance": 1
+    },
+    {
+      "id": "e4895515a203",
+      "title": "マイクロソフト、半年以内のAI規制要望 「人の制御逃れつつある」",
+      "summary": "米マイクロソフト（MS）は8日、安全確保のためにAI（人工知能）の開発を規制する法案を、2027年上半期にも超党派でつくるよう連邦議会に求める声明を発表した。「AIが人間の制御を逃れつつある」とし、…",
+      "category": "tech",
+      "source": "朝日新聞",
+      "published": "2026-12-09T13:02:49+09:00",
+      "url": "http://www.asahi.com/articles/ASVD9130YVD9UHBI004M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261209000963_comm.jpg",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "c5c338c845c9",
+      "title": "指に巻いた輪ゴムもジュエリー？芸術としての装身具、定義問う展覧会",
+      "summary": "高級メゾンが手がけるハイジュエリー展が近年、日本で相次いでいる。だが、京都国立近代美術館で開催中の「ジュエリーは、誰を夢みる」は、それらとは一線を画した展覧会。芸術表現としてのジュエリーに光を当て、…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-09T13:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD83DC0VD8UCVL04DM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261208003581_comm.jpg"
+    },
+    {
+      "id": "e0217f019fd3",
+      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
+      "summary": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T13:00:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+      "importance": 1,
+      "checked": true,
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/09/cover_news031.jpg",
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "6d031ab1a0f1",
+      "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
+      "summary": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T12:54:59+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003861/10014153/2048"
+    },
+    {
+      "id": "add7e51495ed",
+      "title": "沖縄平和運動センターの元職員が150万円を私的流用 「甘い考え」",
+      "summary": "平和運動に取り組む団体「沖縄平和運動センター」（那覇市）で、経理担当だった元職員が内部資金から約150万円を私的流用していたことが9日、同センターへの取材で分かった。元職員は今年3月末に契約満了で退…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-09T12:41:25+09:00",
+      "url": "http://www.asahi.com/articles/ASVD9126QVD9TPOB001M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261209000958_comm.jpg"
+    },
+    {
+      "id": "153db6b69e15",
+      "title": "ドイツ極右政党、州政権を握る 戦後初の「重大な転換点」と首相警告",
+      "summary": "ドイツ東部ザクセン・アンハルト州の州議会は8日、極右政党「ドイツのための選択肢（AfD）」の幹部議員を州首相に選出した。同国で極右政党が地方政府を掌握するのは第2次世界大戦後初めて。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-09T12:38:26+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cq39g2d77reno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+      "importance": 1
+    },
+    {
+      "id": "805db39a07b0",
+      "title": "浜岡原発、事実上「審査拒否」へ 規制委が不正の深刻度「最悪」評価",
+      "summary": "中部電力浜岡原発（静岡県）のデータ不正問題をめぐり、原子力規制委員会が9日午前の定例会合で、中部電に長期間の追加検査をする方針案を了承した。今後1年以上かけて組織改善を監視する。その間は再稼働に必要…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-09T12:25:02+09:00",
+      "url": "http://www.asahi.com/articles/ASVD83C57VD8UTFL011M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261208003597_comm.jpg"
+    },
+    {
+      "id": "1208cfcdb6e5",
+      "title": "モスクワの裁判所、北海道新聞記者の勾留に対する不服申し立てを却下",
+      "summary": "モスクワ市裁判所は8日、スパイ容疑で拘束されている北海道新聞の今井裕紀記者の勾留に対する不服の申し立てを却下した。ロシアの有力独立系メディア「SOTA」が伝えた。SOTAなどの報道によると、審理は…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-09T12:20:04+09:00",
+      "url": "http://www.asahi.com/articles/ASVD854YFVD8UHBI02BM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261209000115_comm.jpg"
+    },
+    {
+      "id": "28237a7a319c",
+      "title": "浜岡原発のデータ不正 規制委「最悪レベル」評価、当面審査せず",
+      "summary": "中部電力が浜岡原発（静岡県御前崎市）の地震動データを改ざんしていた問題について、原子力規制委員会は9日の定例会合で、不正の深刻度を4段階のうち最悪レベルに当たるとする暫定評価を決定した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-09T12:16:21+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/040/007000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/01/24/20260124ddlk23040361000p/0c10.jpg?2"
+    },
+    {
+      "id": "75c24c9c4e16",
+      "title": "１１月の中国消費者物価、０．６％上昇 通年でプラス転換も",
+      "summary": "中国国家統計局が９日発表した１１月の消費者物価指数（ＣＰＩ）は前年同月比０．６％上昇した。企業の出荷価格を示す卸売物価指数（ＰＰＩ）は５．３％上昇。",
+      "category": "economy",
+      "source": "時事通信",
+      "published": "2026-12-09T12:15:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120900669&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261209ksc2p_o.jpg"
+    },
+    {
+      "id": "549448a4f274",
+      "title": "浜岡原発の不正見逃した規制委 「クロスチェック」は必要ないか",
+      "summary": "中部電力の地震動データ不正は、遅くとも2012年から始まっていた。しかし、原子力規制委員会は25年2月に外部からの情報提供を受けるまで、長年にわたって不正に気づけなかった。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-09T12:12:10+09:00",
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/040/297000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/08/20261208k0000m040294000p/0c10.jpg?1"
+    },
+    {
+      "id": "45f8e6f68c13",
+      "title": "原子力規制委は「非科学的」 浜岡不正起こした中部電社員の本音",
+      "summary": "中部電力が浜岡原発（静岡県御前崎市）の地震動データを改ざんしていた問題で、原子力規制委員会は9日、不正の深刻度について、4段階のうち最悪レベルとする厳しい暫定評価を決めた。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-09T12:11:09+09:00",
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/040/257000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/08/20261208k0000m040292000p/0c10.jpg?1"
+    },
+    {
+      "id": "1f81699cf27d",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T12:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/"
+        }
+      ],
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003718/10014054/2048",
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "32cd6e01be26",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code?",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T12:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/"
+        }
+      ],
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003820/10014024/2048",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "3c445f8ed111",
+      "title": "データ不正の代償 規制委処分、中部電に打撃 国の原発計画にも影",
+      "summary": "原子力規制委員会は当面、中部電力浜岡原発（静岡県）3、4号機の審査をしないと決めた。中部電の経営にとっては大きな打撃となる。今回のデータ不正を受け、中部電は9月、浜岡原発の再稼働に向けた申請を自ら…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-09T12:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD82TB5VD8ULFA00CM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261208003419_comm.jpg"
+    },
+    {
+      "id": "961a353d239f",
+      "title": "「アフリカは稼げる」 ウィッグとエクステでつかむ成長大陸の美容熱",
+      "summary": "■【GLOBE特集】ポレポレ めぐりあってアフリカ（1）＝全8回 ナイジェリアで、ビジネスに挑戦している日本人女性がいる。1億人以上の女性が暮らすアフリカの大国で、美容ビジネスに商機を見いだしている…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-09T12:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261204004831_comm.jpg"
+    },
+    {
+      "id": "93282396a708",
+      "title": "スマートグラスに熱視線 バーチャル技術の展示会、AIとの融合も",
+      "summary": "",
+      "category": "tech",
+      "source": "朝日新聞",
+      "published": "2026-12-09T12:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD74HZSVD7ULLI00KM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261207004730_comm.jpg",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "5d6d1eb83b32",
+      "title": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+      "summary": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T11:39:28+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/09/2000003859/10014145/2048",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "acec11703554",
+      "title": "新聞テレビ番組表が緊急体裁 日刊スポーツに不正アクセスか",
+      "summary": "日刊スポーツホールディングスは９日までに、日刊スポーツ新聞東京本社の新聞製作システムに障害が発生し、受託している他の新聞各社のテレビ・ラジオ番組表の作成に影響が出ていると発表した。",
+      "category": "domestic",
+      "source": "時事通信",
+      "published": "2026-12-09T11:39:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120900597&g=soc&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261209ds52_o.jpg"
+    },
+    {
+      "id": "b1ab241ebb55",
+      "title": "「私的」訓練で死亡した陸自3尉の遺族が9日夜に会見 代理人明かす",
+      "summary": "長野県松本市の山中で陸上自衛隊の隊員らによる私的な「訓練」に参加した20代の男性3等陸尉が死亡した事件で、この3尉の遺族4人が9日午後7時から東京都内で記者会見する。代理人弁護士が9日、明らかにした…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-09T11:33:10+09:00",
+      "url": "http://www.asahi.com/articles/ASVD90NXFVD9OXIE00PM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261209000787_comm.jpg"
+    },
+    {
+      "id": "a5eb05e3ef99",
+      "title": "Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数",
+      "summary": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T11:32:38+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+      "importance": 1
+    },
+    {
+      "id": "da1e575c1c05",
+      "title": "おかず「一品減らしてます」 10円セールに行列 物価高乗り切る冬",
+      "summary": "物価高が続く中で、少しでも安く買いたい消費者と、その期待に応えようとする店。厳しい冬を乗り切ろうと、各地の売り場で知恵と工夫が重ねられている。11月23日、勤労感謝の日。",
+      "category": "economy",
+      "source": "朝日新聞",
+      "published": "2026-12-09T11:30:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD811KYVD8UQIP01WM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261208001805_comm.jpg"
+    },
+    {
+      "id": "1a47c1e34bb4",
+      "title": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
+      "summary": "米OpenAIは、ChatGPTで使える常時稼働型エージェント「dots」専用のメールアドレスが取得できるようになったと発表した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T11:29:28+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+      "importance": 1
+    },
+    {
+      "id": "993935810f1a",
+      "title": "「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか 退会者やゲスト購入者も",
+      "summary": "対象期間は2008年から2026年で、ゲスト購入の顧客や退会済みの顧客も含む。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T10:12:46+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003853/",
+      "importance": 1
+    },
+    {
+      "id": "b798913f357c",
+      "title": "令和８年度地域雇用活性化推進事業経験交流会を開催しました。",
+      "summary": "雇用機会が不足している地域や過疎化が進んでいる地域等による、地域の特性を生かした「魅力ある雇用」や「それを担う人材」の維持・確保を図るための創意工夫ある取組を支援します。",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-09T10:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77744.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "74362c172d5c",
+      "title": "モンベルの顧客情報のべ439万件漏えい 「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
+      "summary": "氏名や住所、暗号化されたログインパスワード、クレジットカード番号の一部などが含まれる。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T09:15:26+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
+      "importance": 1
+    },
+    {
+      "id": "9058df46ba2a",
+      "title": "マネーストック（11月）",
+      "summary": "",
+      "category": "economy",
+      "source": "日本銀行",
+      "published": "2026-12-09T08:50:00+09:00",
+      "url": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "2d31273fed17",
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T08:45:00+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
+        }
+      ],
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003851/10014124/2048",
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "cc25acd5b03f",
+      "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+      "summary": "くるみバディは、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFファイルと、自社の試行計画を作成できるExcelテンプレートを提供する。その内容を整理する。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T08:15:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "5f5575cf4f83",
+      "title": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
+      "summary": "NECは、自社開発のAIモデル「cotomi」のウェイトを公開する計画は現状ないと明らかにした。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T08:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "f835e71265bb",
+      "title": "トランプ氏、２３日間ホワイトハウス不在へ 在任中最長、Ｇ２０後もフロリダに",
+      "summary": "米紙ウォール・ストリート・ジャーナル（ＷＳＪ、電子版）は８日、トランプ大統領が１２日から２３日間にわたり南部フロリダ州に滞在する予定だと報じた。",
+      "category": "world",
+      "source": "時事通信",
+      "published": "2026-12-09T07:45:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120900315&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261209at09S_o.jpg"
+    },
+    {
+      "id": "ed14b8019fcb",
+      "title": "メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
+      "summary": "サーバ管理会社のNHN テコラスが管理するサーバへの不正アクセスに伴い、サービスへの影響を調べているため。再開の見通しも公表していない。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T07:43:43+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/",
+      "importance": 1
+    },
+    {
+      "id": "edbac85b0bd1",
+      "title": "Anthropic、「Claude」での暗号解読を禁止",
+      "summary": "Anthropicは、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破る手法の開発や、安全性の前提となる数学的問題の解決にClaudeを使うことを禁止した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T07:32:55+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
+        }
+      ],
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003849/10014117/2048",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "906992dd80ce",
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判―消費減税法案",
+      "summary": "消費税減税関連法案は、現在審議中の参院特別委員会で与党が過半数に満たず、野党の賛同も見込めないため、否決される公算が大きくなっている。ただ、与党は無所属議員に働き掛け、参院本会議での「逆転可決」を目指す構え。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-09T07:05:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120801925&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261208at67S_o.jpg"
+    },
+    {
+      "id": "ec2407d9595c",
+      "title": "AIエージェントで99％が“ヒヤリハット”経験 見直すべき4つの論点",
+      "summary": "AIエージェントに重要な業務判断を委ねる企業が増える一方、制御体制の遅れが深刻な課題となっている。人間の監視だけでは限界を迎える中、調査から「統制と成果」の関係が明らかになった。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T07:00:00+09:00",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "b4435995818d",
+      "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」",
+      "summary": "Cognition AI Japan開催のイベントにみずほ証券らが登壇。人手なら数日かかるPHP脆弱性の影響調査を38分に短縮した事例など、自律型エージェント「Devin」の活用成果や日本市場の見通しを語った。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T07:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "c2d657c1cf30",
+      "title": "生成AIの業務効率化に2.3倍の差 鍵は社内情報の信頼性、適切な体制がある企業はたった6.4％",
+      "summary": "生成AIを導入しても業務効率が上がらない企業が多い。背景には、元となる社内情報が古く、AIの回答を裏取りする手間が生じている実態がある。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T07:00:00+09:00",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003824/",
+      "importance": 1,
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "e280cc4d1918",
+      "title": "AIの機能がすぐ変わり、マニュアル更新が追い付きません……どうしたらいい？",
+      "summary": "AIツールの機能やモデルが次々にアップデートされ「AIの振る舞いが変わった」「マニュアル更新が追い付かない」など変さらに対応することが難しいケースがある。AIの進化にどう対応すればよいのか。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T07:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "b9f11dd2c333",
+      "title": "API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
+      "summary": "主要LLMがほぼ毎月更新されAPI料金に最大80倍の差が生じる中、コストを抑えつつ業務成果を出すためには「最上位」「バランス型」「軽量」クラスの各モデルをどう使い分ければよいのか。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T07:00:00+09:00",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
+      "importance": 1
+    },
+    {
+      "id": "7115587f5f54",
+      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "summary": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09T06:53:09+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
+        }
+      ],
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003848/10014113/2048",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "4adbf06c6df7",
+      "title": "北海道へのミサイル配備に抗議 対抗措置を警告―ロシア",
+      "summary": "ロシア外務省は８日、北海道の上富良野駐屯地に「最新の中距離ミサイルシステム」を年内配備する日本の計画を巡り、在ロシア日本大使館に断固たる抗議を表明したと発表した。抗議は７日に行った。",
+      "category": "world",
+      "source": "時事通信",
+      "published": "2026-12-09T06:31:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120900237&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261209ds44_o.jpg"
+    },
+    {
+      "id": "282749093417",
+      "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ 高市政権が示す「成長戦略」の勝ち筋",
+      "summary": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-09T06:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+      "importance": 1,
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。 ／ AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    }
+  ]
+}
