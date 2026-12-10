@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:12:03+09:00",
+  "items": [
+    {
+      "id": "11bf847d98d2",
+      "title": "北朝鮮発射のミサイル可能性あるもの、既に落下か 防衛省",
+      "summary": "防衛省は10日、北朝鮮から弾道ミサイルの可能性があるものが発射されたと発表した。ミサイルはすでに落下したとみられる。",
+      "category": "world",
+      "source": "毎日新聞",
+      "published": "2026-12-10T16:53:29+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/030/192000c",
+      "others": [
+        {
+          "source": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026121001025&g=flash&m=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/11/14/20261114ddm001010153000p/0c10.jpg?1"
+    },
+    {
+      "id": "84eb6dc0e827",
+      "title": "エヌビディア、フアンCEOの基本給を1ドルに 米政府から多額制裁金を科される恐れあると",
+      "summary": "米半導体大手エヌビディアが、最高経営責任者（CEO）に復帰したジェンスン・フアン氏の年間基本給を150万ドル（約2億4200万円）から1ドル（約160円）に減額したことが9日、米証券取引委員会（SEC）への提出書類で明らかになった。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-10T14:14:28+09:00",
+      "url": "https://www.bbc.com/japanese/articles/ck87920g4qjpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/15c8/live/b12ae6f0-f43c-11f1-b748-f79af30c14a9.jpg",
+      "others": [
+        {
+          "source": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003891/"
+        },
+        {
+          "source": "朝日新聞",
+          "url": "http://www.asahi.com/articles/ASVDB0QMBVDBUHBI00MM.html?ref=rss"
+        }
+      ],
+      "importance": 2,
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。"
+    },
+    {
+      "id": "cb35b1b4d4ca",
+      "title": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と トランプ氏のウクライナ支援を疑問視したことを非難",
+      "summary": "アメリカのマルコ・ルビオ国務長官は9日、ウクライナのウォロディミル・ゼレンスキー大統領を「恩知らず」と非難した。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-10T12:30:03+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cr3wgypgqwqpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+      "others": [
+        {
+          "source": "朝日新聞",
+          "url": "http://www.asahi.com/articles/ASVDB1D07VDBUHBI00VM.html?ref=rss"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "834bb873cb26",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "summary": "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T06:50:24+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003868/10014160/2048",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "a02fa8e38fe7",
+      "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
+      "summary": "日本各地の空港で9日午後12時半ごろ、航空各社の搭乗手続きシステムや手荷物システムに不具合が発生した。障害は同日夕まで数時間続き、欠航や遅れなど運航に大きな影響が出た。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-09T20:29:45+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e500/live/da753c70-f3c1-11f1-a094-5fdc692f3e33.jpg",
+      "others": [
+        {
+          "source": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "92cf5ac7b15b",
+      "title": "囲碁・結城聡九段が最速1400勝 最年少、関西棋院では初",
+      "summary": "囲碁の結城聡九段（54）が10日、大阪市中央区の関西棋院で打った棋聖戦の予選トーナメント1回戦で松本奈代子二段（70）に176手で白番中押し勝ちし、プロ入りから最速の42年9カ月で通算1400勝（632敗2持碁）を達成した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T18:04:04+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/200/219000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/10/20261210k0000m200217000p/0c10.jpg?1"
+    },
+    {
+      "id": "66895a897a54",
+      "title": "ハルキストゆかりのレストランで火災 北海道美深町の「BSB」",
+      "summary": "9日午後9時10分頃、北海道美深町大通北4丁目の「レストランBSB」から煙が上がっていると通行人から警察に通報があった。レストランは、れんが造りの元倉庫。内部が焼けたが、営業時間外で、けが人はいなか…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-10T18:01:21+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB2VXNVDBIIPE00MM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210003574_comm.jpg"
+    },
+    {
+      "id": "3af125cb2a3b",
+      "title": "ウルドつなぐド:伝田亮太が思う「ちょっと心配なこと」ウルド・リレーコラム/3",
+      "summary": "バレーボールSVリーグ男子の2026～27年シーズンの序盤、ウルフドッグス名古屋は好調をキープしています。名古屋の選手らの「今」をお届けするリレーコラムの第3回は、ミドルブロッカーの伝田亮太選手（35）がつづります。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T18:00:13+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/050/291000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/09/20261209k0000m050296000p/0c10.jpg?1"
+    },
+    {
+      "id": "4974d3cf908f",
+      "title": "緊迫する中東情勢:退陣濃厚ネタニヤフ氏の運命は 「アイゼンコット新政権」に弱点",
+      "summary": "イスラエル国会（定数120）でアイゼンコット元参謀総長が率いる新政権が樹立される公算が大きくなった。実現すれば、4年ぶりの政権交代となるが、新政権には「弱点」がついて回る。",
+      "category": "world",
+      "source": "毎日新聞",
+      "published": "2026-12-10T18:00:12+09:00",
+      "url": "https://mainichi.jp/articles/20261204/k00/00m/030/230000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/11/30/20261130k0000m030003000p/0c10.jpg?2"
+    },
+    {
+      "id": "d68eb1f391b4",
+      "title": "ノーベル賞、硤合さんが開いた生命誕生の謎の扉 Newtonで読む",
+      "summary": "ノーベル賞授賞式は、毎年12月10日（日本時間11日未明）に行われる。この日は創設のきっかけとなったアルフレッド・ノーベルの命日でもある。2026年のノーベル化学賞は、東京理科大学の硤合憲三栄誉教授…",
+      "category": "science",
+      "source": "朝日新聞",
+      "published": "2026-12-10T18:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD80CW6VD8BNEH005M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261208001315_comm.jpg"
+    },
+    {
+      "id": "c4323bfd6730",
+      "title": "硤合さんノーベル賞授賞式へ 研究仲間「30年前から言われていた」",
+      "summary": "ノーベル化学賞に選ばれた東京理科大の硤合憲三栄誉教授（76）が10日（日本時間11日未明）、ストックホルムのコンサートホールで開かれる授賞式に臨む。有力候補としてはあまり知られていなかったが、硤合さ…",
+      "category": "science",
+      "source": "朝日新聞",
+      "published": "2026-12-10T18:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB12TRVDBUTFL00CM.html?ref=rss",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "dba6b0c9ada3",
+      "title": "愛知・東栄町長が謝罪 町選管委員長のオウム発言問題受け",
+      "summary": "愛知県東栄町選挙管理委員長が日本共産党について「オウム真理教と一緒だ」などと発言した問題で、村上孝治町長は10日、「私からもおわびしたい」と謝罪した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:56:44+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/310/212000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/10/20261210k0000m310218000p/0c10.jpg?1"
+    },
+    {
+      "id": "3619bf2b162b",
+      "title": "東京都内のインフルエンザ患者数、注意報基準上回る 今季2度目",
+      "summary": "東京都は11月30日～12月6日のインフルエンザの定点医療機関1カ所あたりの患者報告数が15・37人となり、再び注意報基準を上回ったと10日、発表した。今シーズンの基準超えは9月7～13日に続いて2度目。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:54:05+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/310/211000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2020/09/17/20200917k0000m040111000p/0c10.jpg?2"
+    },
+    {
+      "id": "7edbda0128e5",
+      "title": "高市首相、１１日の参院審議出席 消費減税採決、立民は態度保留",
+      "summary": "自民党の磯崎仁彦参院国対委員長と立憲民主党の斎藤嘉隆国対委員長は１０日、国会内で会談し、消費税減税関連法案を審議する１１日の参院特別委員会に高市早苗首相が出席して１時間の質疑を行うことで合意した。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-10T17:54:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121000623&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261210at50S_o.jpg"
+    },
+    {
+      "id": "fa1922ffc10e",
+      "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
+      "summary": "Luupが「私は飲酒運転してません」という文言をラッピングした電動キックボードの展開を発表した。安全啓発運動の一環として、同日から年末にかけて渋谷で30台以上を展開。飲酒運転の防止につなげるという。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T17:49:30+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
+      "importance": 1
+    },
+    {
+      "id": "67f26af6ddb5",
+      "title": "蛯原大弥は4位発進 ジュニアGPファイナル男子SP",
+      "summary": "フィギュアスケートのジュニア・グランプリ（GP）シリーズ上位6人が争うGPファイナルが10日、中国・重慶で開幕。男子ショートプログラム（SP）があり、初出場の蛯原大弥選手（東京・駒場学園高）は75・58点で4位発進した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:47:27+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/050/193000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/10/20261210k0000m050215000p/0c10.jpg?1"
+    },
+    {
+      "id": "56e955ddf0fa",
+      "title": "前立腺がん病巣のみ狙い撃ち 京都府立医大の新治療、QOLも維持",
+      "summary": "京都府立医大は10日、前立腺がんでがん細胞を凍結破壊する治療法を確立し、それに用いる医療機器の適応が薬事承認されたと発表した。病巣を狙い撃ちするため、術後の尿漏れがなく性機能も温存できるという。",
+      "category": "science",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:45:55+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/100/210000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/10/20261210k0000m100214000p/0c10.jpg?1"
+    },
+    {
+      "id": "58500819e446",
+      "title": "受け取った賄賂530億円 元南京市幹部、一審から5カ月で死刑執行",
+      "summary": "中国の最高人民法院（最高裁に相当）は9日、汚職などで死刑判決を受けた江蘇省南京市の元幹部について死刑を執行したと発表した。収賄額は計約22億元（約530億円）に上り、「とても巨額で、国家と人民の利益…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-10T17:45:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB2RGYVDBUHBI00ZM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210003376_comm.jpg"
+    },
+    {
+      "id": "5565d275d025",
+      "title": "宇宙への扉:宇宙の謎に迫るローマン望遠鏡 NASAが観測画像を初公開",
+      "summary": "米航空宇宙局（NASA）は7日、8月30日に打ち上げた「ナンシー・グレース・ローマン宇宙望遠鏡」で撮影した観測画像を初公開した。広大な視野で、最大100億画素の解像度で観測した。",
+      "category": "science",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:40:24+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/040/203000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/10/20261210k0000m040194000p/0c10.jpg?2"
+    },
+    {
+      "id": "d27698f4ac73",
+      "title": "工藤会の「特定危険指定」を1年間延長 指定は全国唯一",
+      "summary": "福岡、山口両県の公安委員会は暴力団対策法に基づき、工藤会（北九州市）の「特定危険指定暴力団」の指定延長を決定した。指定は全国唯一で、延長は14回目。期間は27日から1年間で、決定は福岡が10日付、山口は9日付。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:29:56+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/040/207000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2025/01/30/20250130k0000m040150000p/0c10.jpg?1"
+    },
+    {
+      "id": "fb45c775fefc",
+      "title": "日本製たばこを北朝鮮に不正輸出の疑い 男2人を書類送検、容疑否認",
+      "summary": "日本製のたばこを北朝鮮に不正に輸出したとして、埼玉と兵庫の両県警は10日、ともに中国籍で東京都墨田区に住む会社役員の男（38）と別の会社役員の男（37）を外国為替及び外国貿易法違反（無承認輸出）の疑…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-10T17:29:33+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB05Y7VDBUTNB01KM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210001022_comm.jpg"
+    },
+    {
+      "id": "ab07ad1fb5f2",
+      "title": "北九州中学生2人殺傷から2年 遺族「悲しみと憤り消えない」",
+      "summary": "北九州市小倉南区のマクドナルド店内で中学3年の男女2人が殺傷された事件から14日で2年となるのに合わせ、亡くなった中島咲彩（さあや）さん（当時15歳）の父が10日、報道機関にコメントを寄せた。【田崎春菜】",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:26:42+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/040/205000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2024/12/20/20241220k0000m040074000p/9.jpg?1"
+    },
+    {
+      "id": "d50eb43bc623",
+      "title": "温暖化、看過できぬ水準に 11月の世界気温、初の2度超え",
+      "summary": "欧州連合（EU）の気象情報機関「コペルニクス気候変動サービス」は10日、世界の11月の平均気温が産業革命前と比べて2・05度上回ったと発表した。単月で上昇幅が2度を上回るのは観測史上初めてだ。",
+      "category": "environment",
+      "source": "毎日新聞",
+      "published": "2026-12-10T17:21:27+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/040/181000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/10/20261210k0000m040012000p/0c10.jpg?2"
+    },
+    {
+      "id": "1c53806b3638",
+      "title": "秋篠宮さまの「リタイア」発言 宮内庁長官「考え伺い、適切に対応」",
+      "summary": "秋篠宮さまが自身の61歳の誕生日に際した記者会見で、皇族の公的活動について「リタイアする時期が必要になる」と述べたことをめぐり、宮内庁の黒田武一郎長官は10日の定例会見で、公務の量が適切なものとなる…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-10T17:18:14+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB2P7XVDBUTIL00MM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210003325_comm.jpg"
+    },
+    {
+      "id": "d58f766dc7cf",
+      "title": "あおり運転されたと思い込み、車降りてナイフで脅迫か 容疑の男逮捕",
+      "summary": "あおり運転をされたと思い込んで後続車の運転手にナイフを突きつけたとして、大阪府警は10日、会社員の男（65）=大阪府東大阪市=を暴力行為等処罰法違反（持凶器脅迫）の疑いで逮捕、送検したと発表した。…",
+      "category": "society",
+      "source": "朝日新聞",
+      "published": "2026-12-10T17:17:54+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB2QQ7VDBPTIL00BM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210003326_comm.jpg"
+    },
+    {
+      "id": "e5eb313912b7",
+      "title": "小島和哉「馬車馬のように投げる」 思い出の甲子園での奮投誓う",
+      "summary": "プロ野球・ロッテから国内フリーエージェント（FA）権を行使して阪神に移籍した小島和哉投手（30）の入団会見が10日、大阪市内であった。契約は4年総額10億円規模とみられており、背番号は14。「この…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-10T17:17:18+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB2PSKVDBPTQP006M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210003279_comm.jpg"
+    },
+    {
+      "id": "40a34d5863e7",
+      "title": "対日拡大抑止「永続的で不変」 非核三原則への明言避ける―米高官",
+      "summary": "来日したヨー米国務次官補（軍備管理・不拡散担当）は１０日、東京都内で講演し、米軍の核戦力などで日本を守る「拡大抑止」について、歴代米政権が堅持してきた対日防衛義務の「永続的で不変の要素だ」と強調した。",
+      "category": "domestic",
+      "source": "時事通信",
+      "published": "2026-12-10T17:16:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121001075&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261210at62S_o.jpg"
+    },
+    {
+      "id": "7124574f98ec",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "summary": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-10T17:15:00+09:00",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "5bceff123999",
+      "title": "「隠れ補助金」の税優遇、適用額上位10社の社名公表へ 政府・与党",
+      "summary": "企業への政策減税である租税特別措置（租特）について、政府・与党は適用額の多い企業名を一部公表する方針を固めた。租特ごとに原則として適用額上位10社を公表する方針だ。これまではすべて非公開だった。",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-10T17:12:56+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB269YVDBULFA00CM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210002856_comm.jpg"
+    },
+    {
+      "id": "91395e24cbe4",
+      "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
+      "summary": "Gakken IDのポータルサイトが脆弱性を突いた不正アクセスを受け、個人情報の一部が外部へ漏えいした。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T17:00:03+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+      "importance": 1
+    },
+    {
+      "id": "2ab1438d5384",
+      "title": "第82回ハンセン病元患者家族補償金認定審査会",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-10T16:59:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77997.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "645c63416753",
+      "title": "北朝鮮が日本海に向け飛翔体 弾道ミサイルなら2日連続 韓国軍",
+      "summary": "韓国軍合同参謀本部によると、10日午後4時ごろ、北朝鮮の平壌付近から日本海に向けて短距離弾道ミサイル数発が発射された。ミサイルの飛距離は明らかになっていない。北朝鮮は9日の同じ時間帯にも、平壌付近…",
+      "category": "world",
+      "source": "朝日新聞",
+      "published": "2026-12-10T16:46:48+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB2GF2VDBUHBI014M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210003303_comm.jpg"
+    },
+    {
+      "id": "cf736e487bd4",
+      "title": "地盤割れた「維新票」の動向焦点、現新5人の混戦に 茨城県議選牛久",
+      "summary": "前回2022年、日本維新の会が茨城県議会で初めて議席を獲得した牛久市選挙区（定数2）。翌年の市議選でも勢力を伸ばしたが、今回は無所属に転じた現職と党公認の新顔が対決し、かつて維新の推薦を受けた新顔も…",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-10T16:30:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVD92VQ2VD9OXIE049M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261209002039_comm.jpg"
+    },
+    {
+      "id": "f9f982e460af",
+      "title": "フェイルの発生状況（11月）",
+      "summary": "",
+      "category": "economy",
+      "source": "日本銀行",
+      "published": "2026-12-10T16:30:00+09:00",
+      "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "8d5eb9d62278",
+      "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す",
+      "summary": "グラブルは12月21日、ウマ娘は12月23日、プリコネは24日の再開を目指している。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T16:14:22+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003921/10014346/2048"
+    },
+    {
+      "id": "ac0fc4c42aa0",
+      "title": "所得税の追徴税額 4年連続で過去最高 国税庁",
+      "summary": "国税庁は10日、今年6月までの1年間（2025事務年度）に実施した個人への税務調査について、所得税の申告漏れ総額は8525億円（前事務年度比8・5%減）、追徴税額は1539億円（同7・5%増）だった…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-10T16:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDB0T5NVDBUTIL029M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261210001485_comm.jpg"
+    },
+    {
+      "id": "bd2869427b72",
+      "title": "鶏のケージ飼育禁止へ 雄ひなの殺処分も―ＥＵ法案",
+      "summary": "欧州連合（ＥＵ）欧州委員会は９日、動物福祉の向上に向け、鶏のケージ（おり）飼育を原則禁止する法案を発表した。採卵用の鶏の繁殖に伴って生まれる雄のひなの殺処分も原則禁じる。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-10T15:45:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121000964&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261210ds70_o.jpg"
+    },
+    {
+      "id": "f0c92f93b3ac",
+      "title": "新政権発足へ、信任投票実施 ネタニヤフ氏退陣の公算―イスラエル",
+      "summary": "イスラエル国会（定数１２０）は１０日、中道政党ヤシャルのアイゼンコット党首率いる新たな連立政権に対する信任投票を行う。ヤシャルは９日、新たにユダヤ教超正統派の政党「ユダヤ教連合（ＵＴＪ）」と連立協定で合意。",
+      "category": "world",
+      "source": "時事通信",
+      "published": "2026-12-10T15:37:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121000417&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261210at08S_o.jpg"
+    },
+    {
+      "id": "81bc6142b92a",
+      "title": "独メルツ首相に議会の批判集中 極右政党AfDの州政権掌握で",
+      "summary": "ドイツのメルツ首相が、議会で激しい批判にさらされている。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-10T15:20:01+09:00",
+      "url": "https://www.bbc.com/japanese/articles/c6evrly0x0djo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg",
+      "importance": 1
+    },
+    {
+      "id": "0f31885c1bc5",
+      "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入",
+      "summary": "DeNAは12月9日、ライアットゲームズとの提携で2027年から2年間「ヴァロラント」の国内公式大会を主催すると発表し、スポーツ・スマートシティ事業の売上収益を5年間で倍増させる方針を明らかにした。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T14:58:43+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003917/",
+      "importance": 1
+    },
+    {
+      "id": "7d3ab51c5f71",
+      "title": "【独自】死亡３尉、「訓練」は連日連夜か 山中で４日間、暴行も―自衛隊私的訓練",
+      "summary": "長野県松本市の山中で行われた陸上自衛隊員らによる「私的な訓練」に参加後、２０代の男性３等陸尉が死亡した事件で、「訓練」が４日間にわたり、連日連夜、実施されたとみられることが１０日、捜査関係者への取材で分かった。",
+      "category": "society",
+      "source": "時事通信",
+      "published": "2026-12-10T14:31:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121000210&g=soc&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261210ds41_o.jpg"
+    },
+    {
+      "id": "40d0e41f1fab",
+      "title": "第２回令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会 資料",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-10T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77952.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "37338887b2b2",
+      "title": "薬事審議会を開催します",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-10T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77909.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "629fc5b38b24",
+      "title": "第10回小児がん拠点病院等の指定に関する検討会（開催案内）",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-10T14:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77879.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "a280588b6b42",
+      "title": "第３回 日本人のための食事ガイド（仮称）ワーキンググループの開催について",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-10T13:50:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77505.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "d873256b90b4",
+      "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
+      "summary": "MMDSの他、同社が管理するサーバも影響を受けており、Cygamesの「ウマ娘 プリティーダービー」などが調査のため停止している。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T13:35:25+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
+      "importance": 1
+    },
+    {
+      "id": "942a7da600ab",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供",
+      "summary": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-10T13:33:20+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "7e492426d477",
+      "title": "ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証 “惜しい”部分をCodexでひと工夫",
+      "summary": "ARグラスは映画やゲーム向けと思われがちだが、PCにつなげば外付けディスプレイにもなる。11月から公式サイトでも買えるようになった「Rokid Max 2」は、多くの近視の人がインサートレンズなしで使えるのも魅力だ。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T13:27:01+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003912/",
+      "importance": 1
+    },
+    {
+      "id": "bd0d403f1659",
+      "title": "米中がAI巡り予備的協議 首脳会談に向け「協力できる余地あるかも」 米国務長官が説明",
+      "summary": "米中は9月の首脳会談でAIのリスクに関する対話枠組みの設立で合意しており、ルビオ米国務長官は12月9日、今月の首脳会談に向けたAIの安全管理を巡る予備的な交渉が行われていると明らかにした。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T13:11:33+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003909/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "6a6952f54bea",
+      "title": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
+      "summary": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-10T13:00:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "importance": 1,
+      "checked": true,
+      "image": "https://image.itmedia.co.jp/ait/articles/2612/10/cover_news039.jpg",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "c5265c8d6b36",
+      "title": "空港システム障害の影響で「ゆうパック」配達に一部遅れ",
+      "summary": "全国的に航空便が遅延・欠航したため、航空便で輸送するゆうパックと郵便物の配達に一部遅れが見込まれるという。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T12:34:18+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003906/",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.itmedia.co.jp/news/article/ogp/2612/10/2000003906/10014301/2048"
+    },
+    {
+      "id": "8fff6d96434e",
+      "title": "「クリスタ」開発元からイラストSNS 独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
+      "summary": "イラスト制作ソフト「CLIP STUDIO PAINT」を手掛けるセルシスは12月9日、イラスト投稿SNS「Chiact」（チアクト）を発表した。同日から無料でオープンβ版を提供している。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T12:24:09+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003896/",
+      "importance": 1
+    },
+    {
+      "id": "b7c0ba4a3683",
+      "title": "豪当局がTikTokに罰金命令、未成年のSNS禁止令に基づく初の事例",
+      "summary": "オーストラリア当局は10日、16歳未満のソーシャルメディア利用禁止法に違反したとして、TikTokに罰金を科した。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-10T12:07:40+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cw987213j28zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19d6/live/0ec44a40-f442-11f1-a177-cdd300155b36.jpg",
+      "importance": 1
+    },
+    {
+      "id": "6ee54a31ee99",
+      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
+      "summary": "ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage」は、…",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T12:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
+      "importance": 1
+    },
+    {
+      "id": "317262cc9c52",
+      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+      "summary": "EVメーカーのRivianは、Uber向けの無人ロボタクシー「D2」を2028年に投入すると発表した。SUV「R2」をベースに無人運用向けに設計し、後部座席画面でのAI操作にも対応する。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10T11:58:04+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "1eec8e223a65",
+      "title": "米FRB、金利を0.25%引き上げ 2027年に追加利上げの見込み",
+      "summary": "アメリカの連邦準備制度理事会（FRB）は9日、政策金利を0.25%幅引き上げ、年4～4.25%にした。追加の利上げもあり得るとしている。トランプ大統領は利下げを求めており、その圧力を跳ね返した格好となった。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-10T11:42:08+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cmj4rgx8p052o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d397/live/a74d6b80-f43c-11f1-a177-cdd300155b36.jpg",
+      "importance": 1,
+      "glossary": "政策金利：日本銀行が決める、金利のもとになる基準の金利。上がると、ローンや預金の金利も動きやすくなります。 ／ 利上げ：金利を上げること。預金の利息は増えやすい一方、ローンの返済は増えやすくなります。"
+    },
+    {
+      "id": "36f179a558d4",
+      "title": "イスラエルのアイゼンコット氏、超正統派政党とも連立合意 信任投票を前に足場固める",
+      "summary": "イスラエルの野党指導者ガディ・アイゼンコット氏は9日、新たな少数派政権を拡大するため、超正統派政党「統一トーラー・ユダヤ連合（UTJ）」と連立協定を結んだ。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-10T11:24:54+09:00",
+      "url": "https://www.bbc.com/japanese/articles/c3zxv2x24nlro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+      "importance": 1
+    },
+    {
+      "id": "ff7dc34d495f",
+      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+      "summary": "人材開発統括官の募集について紹介しています。",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-10T11:00:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "91a58dd5d3cc",
+      "title": "（論文）金融研究所DPSの掲載について",
+      "summary": "",
+      "category": "economy",
+      "source": "日本銀行",
+      "published": "2026-12-10T11:00:00+09:00",
+      "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.boj.or.jp/common2/img/common/og_img.jpg"
+    },
+    {
+      "id": "e195c0990249",
+      "title": "米大統領の株購入禁止 法案が下院で可決",
+      "summary": "米下院は９日、米大統領らによる個別株の購入を禁じる法案を可決した。トランプ大統領は、米半導体大手エヌビディアをはじめ多くの株式を保有しているほか、頻繁に売買を繰り返しており、利益相反がたびたび問題視されてきた。",
+      "category": "world",
+      "source": "時事通信",
+      "published": "2026-12-10T10:30:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121000542&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261210ds49_o.jpg",
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。"
+    }
+  ]
+}
