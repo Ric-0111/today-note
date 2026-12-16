@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:15:38+09:00",
+  "generated_at": "2026-12-16T18:25:45+09:00",
   "feeds": [
     {
       "name": "NHK",
@@ -68,7 +68,7 @@
       "name": "時事通信",
       "url": "https://www.jiji.com/rss/ranking.rdf",
       "ok": true,
-      "items": 7,
+      "items": 10,
       "error": ""
     },
     {
@@ -82,14 +82,14 @@
       "name": "厚生労働省",
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "ok": true,
-      "items": 137,
+      "items": 142,
       "error": ""
     },
     {
       "name": "日本銀行",
       "url": "https://www.boj.or.jp/rss/whatsnew.xml",
       "ok": true,
-      "items": 58,
+      "items": 60,
       "error": ""
     },
     {
