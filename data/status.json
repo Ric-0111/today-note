@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:42:13+09:00",
+  "generated_at": "2026-12-18T09:11:40+09:00",
   "feeds": [
     {
       "name": "NHK",
@@ -47,7 +47,7 @@
       "name": "朝日新聞",
       "url": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
       "ok": true,
-      "items": 39,
+      "items": 40,
       "error": ""
     },
     {
@@ -82,14 +82,14 @@
       "name": "厚生労働省",
       "url": "https://www.mhlw.go.jp/stf/news.rdf",
       "ok": true,
-      "items": 130,
+      "items": 137,
       "error": ""
     },
     {
       "name": "日本銀行",
       "url": "https://www.boj.or.jp/rss/whatsnew.xml",
       "ok": true,
-      "items": 61,
+      "items": 63,
       "error": ""
     },
     {
