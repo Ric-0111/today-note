@@ -1,0 +1,734 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:32:54+09:00",
+  "items": [
+    {
+      "id": "b12a7e2e8ebb",
+      "title": "小泉防衛相、メール報告後も「アザと集団暴行、私の中で結びつかず」",
+      "summary": "陸上自衛隊の隊員らが参加した私的な「訓練」で3等陸尉の20代男性が死亡した事件をめぐり、参院外交防衛委員会の質疑が22日、始まった。小泉氏は12月8日に報道が出るまで、陸自側から3回にわたりメール…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-22T11:03:37+09:00",
+      "url": "http://www.asahi.com/articles/ASVDQ0CC4VDQUTFK003M.html?ref=rss",
+      "others": [
+        {
+          "source": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026122200398&g=flash&m=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261222001483_comm.jpg"
+    },
+    {
+      "id": "3bbbd1540c54",
+      "title": "ラムセス2世一族の石棺発見 エジプト首相「極めて重要な意義」",
+      "summary": "エジプト観光・考古省は21日、カイロ南郊サッカラで紀元前13世紀に在位した古代エジプトのファラオ（王）ラムセス2世の息子カエムワセトと、その母イシスネフェルト1世の名が刻まれた三つの石棺や副葬品を発見したと発表した。",
+      "category": "politics",
+      "source": "毎日新聞",
+      "published": "2026-12-22T09:42:57+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/030/020000c",
+      "others": [
+        {
+          "source": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026122200311&g=int&m=rss"
+        }
+      ],
+      "importance": 2,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/07/30/20260730k0000m030001000p/0c10.jpg?3"
+    },
+    {
+      "id": "501ed4cd1952",
+      "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
+      "summary": "AI文字起こしツール「Notta」がサイバー攻撃を受け、サービスを停止している。Web版やスマートフォンアプリなどが利用できない状況が続いており、1?2日以内の再開を目指す。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21T19:43:53+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/"
+        }
+      ],
+      "importance": 2,
+      "glossary": "サイバー攻撃：ネットワークを通じて、コンピューターやシステムに侵入したり、止めたりする攻撃。 ／ AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "554c9a9fef1b",
+      "title": "等身大の「AI高虎」伊賀上野城に 大河にも登場、その遺訓は？",
+      "summary": "伊賀上野城天守（三重県伊賀市上野丸之内）に、伊賀を治めた初代藤堂藩主の藤堂高虎を等身大で画像生成した「AI高虎」がお目見えした。自己紹介や城の見どころ案内をする。高虎が登場したNHK大河ドラマ「豊臣兄弟！",
+      "category": "tech",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:32:45+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/310/042000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222ddlk24040289000p/0c10.jpg?1",
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "10afad0723e9",
+      "title": "小泉氏「警察に任せるべきだと」 隊員死亡、2回目メール報告に",
+      "summary": "小泉進次郎防衛相は22日の参院外交防衛委員会で、「私的訓練」後に陸上自衛隊員が死亡した事件で、陸自側からの2回目のメールの報告で、警察の捜査についても言及されていたことについて「警察の捜査が始まるので、影響を与えてならないし、警察に任せるべきだという思いも率直にあった」と述べた。",
+      "category": "society",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:28:49+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/010/052000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222k0000m010053000p/0c10.jpg?1"
+    },
+    {
+      "id": "dea6eaaba22a",
+      "title": "「支え気づいて」西武・森脇投手が講演 負傷からの復活振り返る",
+      "summary": "京都府綾部市の綾部市立志賀小学校で15日、プロ野球・埼玉西武ライオンズの投手、森脇亮介さん（34）が「夢をあきらめない心～逆境を乗り越えて再びマウンドへ」と題し、全校児童31人と地域住民らに講演した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:15:24+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/310/039000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222ddlk26050254000p/0c10.jpg?2"
+    },
+    {
+      "id": "7eef1d5020f1",
+      "title": "最近の山火事、なぜ大規模に? 専門家が語る四つの理由と防止策",
+      "summary": "近年、国内外で大規模な山火事が相次いでいる。何が起きているのか。空気が乾燥する季節を迎えるにあたり、日本大の串田圭司教授（地球環境学）にメカニズムや対策を聞いた。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:15:20+09:00",
+      "url": "https://mainichi.jp/articles/20261221/k00/00m/040/207000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/21/20261221k0000m040232000p/0c10.jpg?1"
+    },
+    {
+      "id": "d4dec5bfd012",
+      "title": "タイパ時代に急須で一服 広島の在来種使った日本茶カフェ",
+      "summary": "",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:15:13+09:00",
+      "url": "https://mainichi.jp/articles/20261221/k00/00m/310/109000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/21/20261221k0000m310112000p/0c10.jpg?1"
+    },
+    {
+      "id": "bb3fe173bba2",
+      "title": "「スプレーかけられた」と通報 名古屋市中心部のビル けが人複数",
+      "summary": "22日午前9時50分ごろ、名古屋市中区丸の内3丁目のビルに入るコンビニエンスストアの店員から「スプレーをかけられ、棒で殴られた」と男性が話していると110番通報があった。愛知県警によると、男性はけが…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-22T11:15:06+09:00",
+      "url": "http://www.asahi.com/articles/ASVDQ0D6WVDQOIPE017M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261222001339_comm.jpg"
+    },
+    {
+      "id": "28d79e4ed6b7",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+      "summary": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T11:14:07+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
+        }
+      ],
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "284eeb6939cf",
+      "title": "小泉氏「あざと集団暴行結びつかず」 「特別速報」メール報告で",
+      "summary": "小泉進次郎防衛相は22日の参院外交防衛委員会で、陸上自衛隊員が「私的訓練」後に死亡した後、防衛省・陸自側から3回にわたりメールで報告を受けていたことについて「集団暴行のような凄惨（せいさん）な事案だと想像がつくような十分な情報ではなかった」と述べた。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:03:32+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/010/030000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222k0000m010043000p/0c10.jpg?1"
+    },
+    {
+      "id": "14b181ed85f2",
+      "title": "「税」のカタチ:消費減税は「壮大な社会実験」 明太子の老舗社長が望む税制とは",
+      "summary": "",
+      "category": "science",
+      "source": "毎日新聞",
+      "published": "2026-12-22T11:00:23+09:00",
+      "url": "https://mainichi.jp/articles/20261221/k00/00m/020/084000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/21/20261221k0000m020080000p/0c10.jpg?1"
+    },
+    {
+      "id": "5b73563620b3",
+      "title": "アメリカの原潜対応に翻弄される豪州 日本が向き合うべき課題とは",
+      "summary": "",
+      "category": "world",
+      "source": "朝日新聞",
+      "published": "2026-12-22T11:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDL46V3VDLUHBI01LM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261218005290_comm.jpg"
+    },
+    {
+      "id": "57aa5221ab8d",
+      "title": "金正恩氏「核態勢強化で追加措置」 日本の長射程ミサイル念頭か",
+      "summary": "北朝鮮の重要会議、朝鮮労働党中央委員会拡大総会が18日から21日まで開催された。金正恩（キム・ジョンウン）総書記は演説で「核態勢の強化において決定的となる追加措置を取った」と強調した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T10:45:09+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/030/026000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/19/20261219k0000m030064000p/0c10.jpg?1"
+    },
+    {
+      "id": "9f4574287549",
+      "title": "小泉氏、特別速報メールでも事案「推察困難」 陸自「私的訓練」",
+      "summary": "小泉進次郎防衛相は22日の閣議後記者会見で、陸上自衛隊員らの「私的訓練」に参加した3等陸尉が死亡した事件直後に「特別速報」と題した報告メールを受け取ったことを巡り、重大性を早い段階で認識できた可能性を問われて「現在報道されているような事案だと推察するのは困難だった」と釈明した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T10:44:39+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/010/027000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222k0000m010029000p/0c10.jpg?1"
+    },
+    {
+      "id": "0d5f04c54470",
+      "title": "国連暫定トップ選出も…分断深まる安保理 地域輪番制重視の声も",
+      "summary": "国連安全保障理事会は21日、2027年1月から国連事務総長を暫定的に代行するポストを設置し、南米ガイアナ出身のキャサリン・ポラード国連事務次長（66）を選出する決議案を全会一致で採択した。",
+      "category": "world",
+      "source": "毎日新聞",
+      "published": "2026-12-22T10:42:11+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/030/021000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222k0000m030009000p/0c10.jpg?2",
+      "glossary": "安保理：国連安全保障理事会。世界の平和と安全に責任を持つ、国連の機関。"
+    },
+    {
+      "id": "fa7dcfe870e8",
+      "title": "医薬品医療機器等法に基づく行政処分について",
+      "summary": "",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-22T10:40:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78212.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "571c4589f765",
+      "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
+      "summary": "古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS 15.2以上からiOS 18以上に引き上げると発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T10:39:31+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
+      "importance": 1
+    },
+    {
+      "id": "c2c5076141d9",
+      "title": "金銭授受は「慣例」 証人尋問で複数が証言 福岡県議会・百条委",
+      "summary": "21日の福岡県議会の調査特別委員会（百条委員会）で、正副議長ポストを巡る金銭授受について証人尋問があった。正副議長経験者らは、就任前後に金銭を用意し、会派や蔵内勇夫前議長（議員辞職）に渡したと証言した。",
+      "category": "domestic",
+      "source": "毎日新聞",
+      "published": "2026-12-22T10:37:45+09:00",
+      "url": "https://mainichi.jp/articles/20261222/k00/00m/310/023000c",
+      "importance": 1,
+      "checked": true,
+      "image": "https://cdn.mainichi.jp/vol1/2026/12/22/20261222k0000m010014000p/0c10.jpg?1"
+    },
+    {
+      "id": "38a456ba2018",
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "summary": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T10:31:26+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/"
+        }
+      ],
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "af9da70b052d",
+      "title": "ホルムズ海峡の事態打開「日本の役割期待」 イラン次期駐日大使",
+      "summary": "イランのモハンマドレザ・ナーゼリ次期駐日大使が15日、東京都内で朝日新聞のインタビューに応じた。ホルムズ海峡の支配をめぐる米軍とイラン側の応酬が激化していることを念頭に「日本がイランに対する海上封鎖…",
+      "category": "world",
+      "source": "朝日新聞",
+      "published": "2026-12-22T10:30:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDL42Z8VDLUHBI01HM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261218005166_comm.jpg"
+    },
+    {
+      "id": "47ac0c5a8ea0",
+      "title": "両陛下、来年に欧州2カ国訪問で調整 デンマークとルクセンブルク",
+      "summary": "天皇、皇后両陛下が来年、デンマークとルクセンブルクの2カ国を公式訪問することで調整されていることが、関係者の話でわかった。来年は日本とデンマークが外交関係樹立160周年、ルクセンブルクとは100周年…",
+      "category": "world",
+      "source": "朝日新聞",
+      "published": "2026-12-22T10:09:19+09:00",
+      "url": "http://www.asahi.com/articles/ASVDQ05GNVDQUTIL002M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261222001082_comm.jpg"
+    },
+    {
+      "id": "8b56bda5e1d1",
+      "title": "会社で使っていいAI、ダメなAI 漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T10:08:29+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004264/",
+      "importance": 1,
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "bccbda99a274",
+      "title": "「2040年までに全テレビ番組同時配信｣ 有識者会議で方針案公表",
+      "summary": "総務省の有識者会議「放送政策委員会」が12月22日午前に始まり、事務局が、テレビ放送のあり方に関する報告書案の骨子を公表した。小規模な中継局などの廃止を視野に入れ、遅くとも2040年までに原則全ての…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-22T10:04:38+09:00",
+      "url": "http://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261222001083_comm.jpg"
+    },
+    {
+      "id": "e1ce10c71a99",
+      "title": "制裁下のICC副所長「苦しみは人生の一部」 ロシアから有罪判決も",
+      "summary": "トランプ米政権から制裁を受けている国際刑事裁判所（ICC、オランダ・ハーグ）副所長のレーヌ・アラピニガンスー裁判官（70）が15日、フランス・ストラスブールで、朝日新聞などのインタビューに応じた。主…",
+      "category": "world",
+      "source": "朝日新聞",
+      "published": "2026-12-22T10:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDP30XGVDPUHBI004M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261221003754_comm.jpg",
+      "glossary": "制裁：国際的なルールに反した国などに対して、貿易やお金のやり取りを制限する対応。"
+    },
+    {
+      "id": "1013256518c9",
+      "title": "浦島太郎の眼でウミガメの謎を探る 主食はクラゲ、ゴミ見分ける種も",
+      "summary": "「ええっ？クラゲを食べてるぞ」 パソコンをのぞき込んでいた日米のウミガメ研究者たちが驚きの声をあげた。2007年夏、岩手県大槌町にある東京大学海洋研究所（現・大気海洋研究所）の研究拠点、国際沿岸…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-22T10:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDC0CT1VDCUJUB001M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261211001194_comm.jpg"
+    },
+    {
+      "id": "95a51aa1a0ab",
+      "title": "延期とサービス停止を経て、ようやく始動 ドコモ・バイクシェア改め「NOLL」が新料金と新型車両を急いだワケ",
+      "summary": "ドコモ・バイクシェアが「NOLL」として再出発しました。3月の発表から延期を重ね、8月には全国規模のサービス停止も起きた中で、同社はなぜ新料金と新型車両の導入を急いだのか。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T10:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004161/",
+      "importance": 1
+    },
+    {
+      "id": "d53546e9f250",
+      "title": "営業毎旬報告（12月20日現在）",
+      "summary": "",
+      "category": "economy",
+      "source": "日本銀行",
+      "published": "2026-12-22T10:00:00+09:00",
+      "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "21138df48b8a",
+      "title": "高市首相「来年いい年に」 報道写真展を鑑賞",
+      "summary": "高市早苗首相は２２日、東京都中央区の日本橋三越本店を訪れ、「２０２６年報道写真展」を鑑賞した。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-22T09:53:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026122200348&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261222at08S_o.jpg"
+    },
+    {
+      "id": "6935892071b9",
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "summary": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T09:30:17+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+      "importance": 1
+    },
+    {
+      "id": "09cf2b0d4820",
+      "title": "北海道の鈴木直道知事、赤字線区問題でJR北に注文「丁寧に議論を」",
+      "summary": "まもなく就任から2期8年を迎える北海道の鈴木直道知事が21日、朝日新聞のインタビューに応じた。JR北海道が「単独では維持困難」とする赤字8線区（通称・黄線区）の議論に「リーダーシップをとる」と述べ、…",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-22T09:30:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDP3STQVDPIIPE00WM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261221004356_comm.jpg"
+    },
+    {
+      "id": "5b93f2e20a7f",
+      "title": "2027年度当初予算案の一般会計総額150兆円超、政府調整",
+      "summary": "政府が月内に閣議決定する2027年度当初予算案で、一般会計の歳出総額を150兆円超とする方向で調整していることがわかった。26年度当初予算（122.3兆円）から大幅に増え、過去最大となる。一方、税収…",
+      "category": "politics",
+      "source": "朝日新聞",
+      "published": "2026-12-22T09:22:12+09:00",
+      "url": "http://www.asahi.com/articles/ASVDP7XD1VDPULFA033M.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261222000847_comm.jpg",
+      "glossary": "閣議決定：内閣（首相と大臣たち）が会議を開いて、正式に決めること。"
+    },
+    {
+      "id": "64cfb7c9c140",
+      "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+      "summary": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T09:05:35+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "ca72fef9c3ba",
+      "title": "【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題",
+      "summary": "■本編動画は記事の末尾に 防衛省・自衛隊のあり方が揺らいでいます。陸上自衛隊の隊員らが参加した私的な「訓練」で3等陸尉の20代男性が死亡した事件では、小泉進次郎防衛相に事件の実態が十分に伝わっていな…",
+      "category": "domestic",
+      "source": "朝日新聞",
+      "published": "2026-12-22T09:00:00+09:00",
+      "url": "http://www.asahi.com/articles/ASVDP0Q8FVDPUEFT00TM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261221001725_comm.jpg"
+    },
+    {
+      "id": "32452273198b",
+      "title": "人を雇う代わりに“知能”を買う時代へ AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
+      "summary": "人を雇い、設備やソフトウェアを買う。企業はそうやって仕事を動かしてきた。だがAIエージェントが「働く」ようになり、その前提が揺らぎ始めている。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T09:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000003975/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "894605cc97d8",
+      "title": "次の国連トップの年内選出を断念 安保理、異例の臨時職を設置へ",
+      "summary": "国連安全保障理事会は21日、年末に任期を終えるグテーレス事務総長の後任を年内に選ぶことを正式に断念し、臨時の事務総長職を置くことを決めた。選出をめぐり強い権限を持つ常任理事国間の意見の隔たりが解消で…",
+      "category": "world",
+      "source": "朝日新聞",
+      "published": "2026-12-22T08:55:31+09:00",
+      "url": "http://www.asahi.com/articles/ASVDP5J0FVDPUHBI00YM.html?ref=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://imgopt.asahi.com/ogp/AS20261222000581_comm.jpg",
+      "glossary": "安保理：国連安全保障理事会。世界の平和と安全に責任を持つ、国連の機関。"
+    },
+    {
+      "id": "f21d72eb4d68",
+      "title": "トランプ氏、無煙炭輸入に１００％関税 中国など標的",
+      "summary": "トランプ米大統領は２１日、電炉での鉄鋼生産に使われる無煙炭に１００％の関税を課す布告に署名した。米国は主にペルーや中国などから輸入しており、標的とした形。",
+      "category": "world",
+      "source": "時事通信",
+      "published": "2026-12-22T08:54:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026122200309&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261222ds48_o.jpg",
+      "glossary": "関税：外国から入ってくる品物にかかる税金。"
+    },
+    {
+      "id": "30a98f54b690",
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」",
+      "summary": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T08:50:14+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/"
+        }
+      ],
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "1790d2829fbe",
+      "title": "半導体の輸出規制強化法案、米議会を通過 日本企業も影響",
+      "summary": "米下院は２１日、半導体の輸出規制を強化する法案を全会一致で可決した。上院は２０日に可決しており、トランプ大統領が署名すれば成立する。",
+      "category": "tech",
+      "source": "時事通信",
+      "published": "2026-12-22T08:46:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026122200305&g=int&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261222ds47_o.jpg",
+      "glossary": "半導体：スマホ、家電、車などの中で、計算や記憶を担う電子部品の材料や部品。"
+    },
+    {
+      "id": "ed43de2d4e15",
+      "title": "行政業務を「Claude」でどこまでこなせるか？ 全国12自治体が試した9つの業務",
+      "summary": "アンドドットは2026年12月8日、全国12自治体が参加したClaudeの業務活用実証事業の成果を公表した。議会記録の全件取得や議事録アプリの試作など、9事例が報告された。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T08:30:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
+      "importance": 1
+    },
+    {
+      "id": "b44c07e70961",
+      "title": "「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点",
+      "summary": "米Gartnerが注目する「使い捨てアプリ」とは何か。米Microsoftが発表したアプリ開発機能「Copilot Code」を入口に、背景や企業に求められる対応を解説する。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T08:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
+      "importance": 1
+    },
+    {
+      "id": "6592138b8fa2",
+      "title": "ファンケルのECサイトにまた不正アクセス 67万人の個人情報閲覧される",
+      "summary": "10月にも不正アクセスによる大規模な会員情報漏えいがあったが、今回も前回も、不正アクセスを受けた経路など詳細は開示していない。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T07:51:03+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
+      "importance": 1
+    },
+    {
+      "id": "08949792cb21",
+      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
+      "summary": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22T07:16:42+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "others": [
+        {
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/"
+        }
+      ],
+      "importance": 1
+    },
+    {
+      "id": "5d44aa2ff93a",
+      "title": "振込手数料95円でも「消耗戦になる」 三菱UFJが最後発で挑む、3メガ法人口座の争奪戦",
+      "summary": "三菱UFJ銀行が中小企業向けデジタル金融サービス「BizMO」を始める。なぜ今、3メガバンクはそろって中小企業の獲得に力を入れるのか。各行のサービスを比較しながら、その背景にある銀行のビジネスの変化を探る。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T07:00:00+09:00",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
+      "importance": 1
+    },
+    {
+      "id": "de6ffd864ec8",
+      "title": "ClaudeからBoxを直接操作可能に アクセス権限・ガバナンスはどうなる？",
+      "summary": "BoxとAnthropicが提携を拡大して「Claude向けBoxプラグイン」を強化した。ClaudeからBoxのファイルを直接操作して業務を完結させられる。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T07:00:00+09:00",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
+      "importance": 1
+    },
+    {
+      "id": "7efe53de7258",
+      "title": "あのRIZAPでもセキュリティにコミットできず……AIへの個人情報誤入力事件の後日談",
+      "summary": "個人利用の生成AIへの顧客データの誤入力が発生したその日、RIZAPの社内では何が起きていたのか。同社の再発防止の取り組みを取材した。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T07:00:00+09:00",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004248/",
+      "importance": 1,
+      "glossary": "生成AI：文章や画像などを、指示に応じてつくり出すAI（人工知能）。"
+    },
+    {
+      "id": "8bf8a46aaa6b",
+      "title": "【独自】３尉、松本駐屯地で意識ない状態 死亡当日朝に「休暇」届け",
+      "summary": "陸上自衛隊員らによる私的「訓練」に参加した３等陸尉が死亡した事件で、３尉が傷害容疑で逮捕された松本駐屯地（長野県）の隊員２人の部屋に運び込まれた際、すでに意識のない状態だったことが２２日、捜査関係者への取材で分かった。",
+      "category": "society",
+      "source": "時事通信",
+      "published": "2026-12-22T05:09:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026122200159&g=soc&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261222at13S_o.jpg"
+    },
+    {
+      "id": "f4ac9bd1297d",
+      "title": "来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
+      "summary": "2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T05:00:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "4abcfe27aea4",
+      "title": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
+      "summary": "AI技術が普及する現代、AIの出力を“うのみ”にせず適切に使いこなすためには何が必要でしょうか。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-22T05:00:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "19741d226f34",
+      "title": "小泉防衛相に「重大事案」報告 「人為的行為」情報も、陸幕が説明―３尉死亡、異常事態早期認識か",
+      "summary": "陸上自衛隊員らの私的「訓練」に参加した３等陸尉が死亡した事件を巡り、防衛省・自衛隊が小泉進次郎防衛相に計３回報告したメールの内容が分かった。",
+      "category": "society",
+      "source": "時事通信",
+      "published": "2026-12-21T21:42:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026122100958&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261221ds68_o.jpg"
+    },
+    {
+      "id": "7200697caea8",
+      "title": "高市首相、牛乳一気飲み 「足は肩幅、手を腰に」",
+      "summary": "「お風呂から出た後は足を肩幅に開く。手を（腰に）当てる。牛乳を飲もう」。",
+      "category": "politics",
+      "source": "時事通信",
+      "published": "2026-12-21T20:41:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026122101062&g=pol&m=rss",
+      "importance": 1,
+      "checked": true,
+      "image": "https://www.jiji.com/news2/kiji_photos/202612/20261221at89S_ogp.jpg"
+    },
+    {
+      "id": "3ff80ecd8164",
+      "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
+      "summary": "三井住友信託銀行は、関連システムへの不正アクセスにより、最大約377万件の顧客情報が漏えいした可能性があると発表した。対象には振込先口座番号やキャッシュカードの暗証番号850件も含まれる。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21T20:40:51+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+      "importance": 1
+    },
+    {
+      "id": "bd6a46640e55",
+      "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence 商用利用も可",
+      "summary": "AI開発企業のThird Intelligenceは、AIモデル「edama-petit-0.1」を公開した。「国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能」としている。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-21T19:59:24+09:00",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "1be8645a89e5",
+      "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
+      "summary": "損害保険ジャパンは12月21日、外部委託先のアンケートシステムが受けた不正アクセスで、合わせて最大約2757万件の顧客情報などが漏えいした可能性があると発表した。",
+      "category": "tech",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21T19:30:56+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+      "importance": 1
+    },
+    {
+      "id": "a86db375e418",
+      "title": "【解説】相次ぐ企業のハッキング被害と個人情報流出、対策はあるのか",
+      "summary": "イギリスではこの1週間、大手企業のサイバーセキュリティー関連の事件が相次いだ。しかし、企業や組織が自分たちを守る方法を指示されている一方で、データが盗まれた人々はどうなるのだろうか？",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-21T17:58:17+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cmdeey6wzw25o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "importance": 1
+    },
+    {
+      "id": "d07e9213d53c",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "summary": "厚生労働省において、以下の内容にて上野厚生労働大臣による閣議後記者会見を実施します。",
+      "category": "science",
+      "source": "厚生労働省",
+      "published": "2026-12-21T17:37:00+09:00",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78238.html",
+      "importance": 1,
+      "checked": true
+    },
+    {
+      "id": "f67e7adefbea",
+      "title": "レオパレス21など不動産32社のAI活用事例集 「使ったツール」「効果の測定条件」も分かる",
+      "summary": "くるみバディは、不動産仲介・賃貸管理会社の国内外32社によるAI導入事例をまとめた資料の無料提供を始めた。利用ツールや効果の測定条件、AIと担当者の役割分担まで分かるという。その中身とは。",
+      "category": "tech",
+      "source": "ITmedia AI+",
+      "published": "2026-12-21T17:30:00+09:00",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+      "importance": 1,
+      "glossary": "AI：人工知能。人のように学んだり、判断したりするコンピューターの技術。"
+    },
+    {
+      "id": "600967554fef",
+      "title": "セルビア工場の大爆発、欧州当局が原因究明支援へ 米紙はロシア関与の見方報じる",
+      "summary": "セルビアの首都ベオグラードの近郊バリチであった爆発物製造工場の大規模爆発で、欧州当局の捜査官と検察官のチームが21日、原因究明を支援するため同国に入る。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-21T17:22:17+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cmy00n5zy64po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+      "importance": 1
+    },
+    {
+      "id": "98dd7c759260",
+      "title": "タイ南部の小島で外国人240人を発見、人身売買の疑いで捜査開始と警察",
+      "summary": "多数の島を擁するタイ南部クラビ県でこのほど、外国人240人と、仮設の収容施設とみられる場所が見つかった。タイ当局は人身売買の疑いで捜査を開始した。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-21T17:08:52+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cqdjjwm3y2gko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
+      "importance": 1
+    },
+    {
+      "id": "e48435ba8db7",
+      "title": "フィリピン副大統領に元コメディアンの上院議員を指名 罷免されたドゥテルテ氏の後任",
+      "summary": "フィリピンのマルコス大統領は21日、先週の弾劾裁判で有罪とされ罷免されたドゥテルテ前副大統領の後任に、テレビや映画の元コメディアンで、長年上院議員を務めているヴィセンテ・ソット3世氏（78）を指名した。",
+      "category": "world",
+      "source": "BBC News Japan",
+      "published": "2026-12-21T16:36:21+09:00",
+      "url": "https://www.bbc.com/japanese/articles/cqe8816w2rdwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc32/live/c368e1d0-fcef-11f1-8146-b7058b3e0bf9.jpg",
+      "importance": 1
+    }
+  ]
+}
