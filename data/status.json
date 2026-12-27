@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:53:23+09:00",
+  "generated_at": "2026-12-27T09:21:24+09:00",
   "feeds": [
     {
       "name": "NHK",
@@ -89,7 +89,7 @@
       "name": "日本銀行",
       "url": "https://www.boj.or.jp/rss/whatsnew.xml",
       "ok": true,
-      "items": 82,
+      "items": 77,
       "error": ""
     },
     {
