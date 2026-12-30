@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-29T12:28:54+09:00",
+  "generated_at": "2026-12-30T10:45:40+09:00",
   "feeds": [
     {
       "name": "NHK",
       "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 7,
+      "error": ""
     },
     {
       "name": "NHK",
       "url": "https://www3.nhk.or.jp/rss/news/cat1.xml",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 264,
+      "error": ""
     },
     {
       "name": "NHK",
       "url": "https://www3.nhk.or.jp/rss/news/cat3.xml",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 12,
+      "error": ""
     },
     {
       "name": "NHK",
       "url": "https://www3.nhk.or.jp/rss/news/cat4.xml",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 72,
+      "error": ""
     },
     {
       "name": "NHK",
       "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 86,
+      "error": ""
     },
     {
       "name": "NHK",
       "url": "https://www3.nhk.or.jp/rss/news/cat6.xml",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 98,
+      "error": ""
     },
     {
       "name": "朝日新聞",
       "url": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
       "ok": true,
-      "items": 40,
+      "items": 39,
       "error": ""
     },
     {
@@ -89,7 +89,7 @@
       "name": "日本銀行",
       "url": "https://www.boj.or.jp/rss/whatsnew.xml",
       "ok": true,
-      "items": 74,
+      "items": 71,
       "error": ""
     },
     {
