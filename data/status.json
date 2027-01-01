@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:29:40+09:00",
+  "generated_at": "2027-01-01T10:47:32+09:00",
   "feeds": [
     {
       "name": "NHK",
@@ -47,7 +47,7 @@
       "name": "朝日新聞",
       "url": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
       "ok": true,
-      "items": 39,
+      "items": 38,
       "error": ""
     },
     {
